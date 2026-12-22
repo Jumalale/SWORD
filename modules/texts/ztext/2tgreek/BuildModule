@@ -1,0 +1,12 @@
+#!/bin/sh -x
+( mod2imp LXX |
+sed -e '/^.... Testament 2 Heading ./,$d' \
+    -e 's|<WT>||g' \
+    -e 's|<GREEK$||' \
+    -e 's|<W\(G[0-9]\+\)>| <sync type="Strongs" value="\1" />|g' \
+    -e 's|<WT\([^>]\+\)>| <sync type="morph" class="Packard" value="\1" />|g' ;
+mod2imp TischMorph |
+sed -e '1,/^...Matthew 1:0/d' ) |
+imp2vs /dev/stdin . 2>&1 | egrep -v 'from file:|adding entry:'
+chmod +r [on]t*
+exit 0
