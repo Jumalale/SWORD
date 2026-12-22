@@ -1,0 +1,42 @@
+#!/bin/sh
+#
+# Hacking up a Tischendorf New Testament from Ulrik Sandborg-Petersen's
+# edited version, available from http://morphgnt.org/projects/tischendorf.
+#
+mkdir -p IMP
+#rm -f IMP/*
+#
+bookset="1CO.txt 1JO.txt 1PE.txt 1TH.txt 1TI.txt 2CO.txt 2JO.txt 2PE.txt 2TH.txt 2TI.txt 3JO.txt AC.txt COL.txt EPH.txt GA.txt HEB.txt JAS.txt JOH.txt JUDE.txt LU.txt MR.txt MT.txt PHM.txt PHP.txt RE.txt RO.txt TIT.txt"
+for f in $bookset ; do
+    echo $f
+    here='xxx'						# deliberate crud.
+    tr -d '\r' < Unicode/$f |
+    (while read book cite para wordKethiv wordQere morph strong lemmastrongs bang lemmaanlex ; do
+	# "cite" format is chapter:verse.wordnum
+	chapter="${cite%%:*}"
+	wordnum="${cite##*.}"
+	verse="${cite%%.*}"
+	verse="${verse##*:}"
+	if [ x"$here" != x"$chapter":"$verse" ] ; then
+	    [ "$para" = P ] && echo '<p />' || echo ''	# terminate line properly
+	    here="$chapter":"$verse"
+	    echo '$$$'"$book" "$here"
+	fi
+	[ "$wordnum" != 1 -a "$para" = P ] && echo -n '<p /> '
+	if [ "$wordKethiv" != "$wordQere" ] ; then
+	    echo -n "<div type=\"variant\" class=\"1\">"
+	fi
+	echo -n "$wordKethiv<sync type=\"Strongs\" value=\"G$strong\" /><sync type=\"morph\" class=\"Robinson\" value=\"$morph\" /><sync type=\"lemma\" class=\"Strongs\" value=\"$lemmastrongs\" /><sync type=\"lemma\" class=\"ANLEX\" value=\"$lemmaanlex\">"
+	if [ "$wordKethiv" != "$wordQere" ] ; then
+	    echo -n "</div> <div type=\"variant\" class=\"2\">$wordQere<sync type=\"Strongs\" value=\"G$strong\" /><sync type=\"morph\" class=\"Robinson\" value=\"$morph\" /><sync type=\"lemma\" class=\"Strongs\" value=\"$lemmastrongs\" /><sync type=\"lemma\" class=\"ANLEX\" value=\"$lemmaanlex\"></div>"
+	fi
+	echo -n " "
+    done ; echo '') |
+    sed -e 's/  \+/ /' \
+	-e 's/ $//' \
+	-e '/^$/d' > IMP/$f
+done
+#
+cat IMP/*.txt > IMP/ALL
+imp2vs IMP/ALL -o . 2>&1 | egrep -v 'adding entry:|from file'
+chmod go+r ?t*
