@@ -1,0 +1,109 @@
+/* CSS Style for FreGeneve1669 on And Bible */
+
+/* Two-columns (optional)
+   Uncomment the next line for enabling the 2-column layout */
+/* body { -webkit-column-count: 2; } */
+
+/* Custom fonts */
+@font-face {
+    font-family: 'EB Garamond, Regular';
+    src: url('./fonts/EBGaramond-Regular.ttf') format('truetype');
+    font-family: 'EB Garamond, Italic';
+    src: url('./fonts/EBGaramond-Italic.ttf') format('truetype');
+    font-family: 'EB Garamond Initials';
+    src: url('./fonts/EBGaramond-Initials.ttf') format('truetype');
+
+}
+
+/* Custom font properties */
+div {
+    /* Preferred fonts */
+    font-family: "EB Garamond", "Linux Libertine O", "Times New Roman", "Times" ;
+    font-size: 1em ;
+
+    /* This feature makes all variations of a selected character accessible. */
+    font-feature-settings: "salt" ;
+
+    /* Swashes (swsh) decorates some letters typically R or Q with
+       typographical flourish, such as an extended serif or terminal. */
+    font-feature-settings: "swsh" ;
+
+    /* Standard Ligatures (liga) combines two (or sometimes three)
+       characters into a single character, e.g. tt. */
+    font-feature-settings: 'liga' ;
+
+    /* Historical Ligatures (hlig) also connects characters like Standard
+       Ligatures but work on historical ones, like “ſt” (instead of “st”). */
+    font-feature-settings: 'hlig';
+
+    /* Discretionary Ligatures (dlig) connects characters like Standard
+       Ligatures but work on not-so-common ones, like “ct”, “st” or “Th”. */
+    font-feature-settings: 'dlig';
+
+}
+
+/* Book title */
+h3 {
+    font-style: normal;
+    font-size: 100% ;
+    text-align: center ;
+}
+
+
+span.hi-x-small-large {
+    font-size: 100%;
+    letter-spacing: 0.3625em ;
+}
+
+span.hi-x-small-normal {
+    font-size: 100%;
+    letter-spacing: normal ;
+}
+
+span.hi-x-big-large {
+    font-size: 200%;
+    letter-spacing: 0.3625em ;
+}
+
+span.hi-x-big-normal {
+    font-size: 200%;
+    letter-spacing: normal ;
+}
+
+span.hi-super {
+    font-size: 40% ;
+}
+
+span.hi-x-small-caps {
+    font-variant-caps: small-caps;
+}
+
+/* Initials */
+span.hi-x-lettrine {
+    display: inline-block ;
+}
+
+/* Old implementation */
+span.hi-x-lettrine::first-letter {
+    font-family: "EB Garamond Initials" ;
+    font-size: 300% ;
+    margin-right: 5px ;
+}
+
+/* future implementation when supported */
+/* span.hi-x-lettrine::first-letter { */
+/*     font-family: "EB Garamond Initials" ; */
+/*     -webkit-initial-letter: 3 2 ; */
+/*     margin-right: 5px ; */
+/* } */
+
+
+span.hi-x-illuminated {
+    display: inline-block ;
+}
+
+span.hi-x-illuminated::first-letter {
+/*    -webkit-initial-letter: 2 1 ; */
+    font-size: 150% ;
+    margin-right: 1px ;
+}
