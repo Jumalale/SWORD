@@ -1,0 +1,40 @@
+#!/bin/bash
+#
+# Vocalized Peshitta content.
+# from http://www.tertullian.org/rpearse/RightToLeft_Syriac/peshitta/
+#
+for i in matthew.htm mark.htm luke.htm john.htm \
+	 acts.htm romans.htm 1corinthians.htm 2corinthians.htm \
+	 galatians.htm ephesians.htm philippians.htm colossians.htm \
+	 1thessalonians.htm 2thessalonians.htm 1timothy.htm 2timothy.htm \
+	 titus.htm philemon.htm hebrews.htm james.htm 1peter.htm 2peter.htm \
+	 1john.htm 2john.htm 3john.htm jude.htm revelation.htm ; do
+    book="${i%.htm}"
+    chapter=0
+    echo "$book" > /dev/tty
+    headnext=false
+    perl -CO -pe 's/&#(\d+);/chr($1)/ge' < "$i" |
+    while read content ; do
+	if [ "$headnext" = true ] ; then
+	    header="$content"
+	    headnext=false
+	    chapter=$[$chapter+1]
+	else
+	    case "$content" in
+		'<H1>'*)
+		    headnext=true
+		    ;;
+		'<sup>'*)
+		    echo "$content" |
+		    sed \
+			-e 's;<sup>1</sup>;'"$book"' '"$chapter"':1 <div class="sechead">'"$header"'</div> ;' \
+			-e 's;<sup>\([0-9]\+\)</sup>;'"$book"' '"$chapter"':\1 ;'
+		    ;;
+	    esac
+	fi
+    done
+done > ALL
+vpl2mod ALL . 1 | egrep -v '^from file: |^adding entry: '
+chmod go+r ot ot.vss nt nt.vss
+rm ALL
+exit 0
