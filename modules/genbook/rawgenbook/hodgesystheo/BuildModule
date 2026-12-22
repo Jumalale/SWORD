@@ -1,0 +1,174 @@
+#!/bin/sh
+#
+# Hackery on Charles Hodge's Systematic Theology, vols. 1-4,
+# as obtained from the Christian Classics Ethereal Library.
+#
+# Stated simply...ick.
+#
+case "$1" in
+    '')      stage=99 ;;
+    -[0-9])  stage=$[-($1)] ;;
+    *)       echo option is -NUMBER. ; exit 1 ;;
+esac
+book="${PWD##*/}"
+#
+# basic text extraction, some early token elimination, blank line removal.
+# also, numerous fixes to errors in the text, esp. missing/broken <div3> keys.
+sed < $book.xml \
+    -e '1,/<ThML.body>/d' \
+    -e '/<\/ThML.body>/,$d' \
+    -e 's|<pb[^/]\+/>||g' \
+    -e '/^[ 	]*$/d' \
+    -e 's|Chapter VI. Roman Catholic Doctrine Concerning the Rule of Faith|Chapter VI. The Protestant Rule of Faith|' \
+    -e 's|3. Deistical Rationalism|2. Deistical Rationalism|' \
+    -e 's|3. articular|3. Particular|' \
+    -e 's|1/ Scriptural Doctrine|1. Scriptural Doctrine|' \
+    -e 's|2/ Traducianism|2. Traducianism|' \
+    -e 's|title="\(Can the Existence of God be proved\)|title="4. \1|' \
+    -e 's|title="\(The Ontological Argument\)|title="1. \1|' \
+    -e 's|title="\(Sovereignty\)|title="15. \1|' \
+    -e '/7. <i>Office of the Senses in Matters of Faith/s|^|</div3><div3 title="7. Office of the Senses in Matters of Faith.">|' \
+    -e '/5. <i>Perspicuity of the Scriptures. The Right of Private/s|^|</div3><div3 title="5. Perspicuity of the Scriptures.">|' \
+    -e '/2. <i>The Cosmological Argument/s|^|</div3><div3 title="2. The Cosmological Argument.">|' \
+    -e '/3. <i>The Teleological Argument/s|^|</div3><div3 title="3. The Teleological Argument.">|' \
+    -e '/4. <i>Objections to the Argument from Design/s|^|</div3><div3 title="4. Objections to the Argument from Design.">|' \
+    -e '/3. <i>The Transition Period/s|^|</div3><div3 title="3. The Transition Period.">|' \
+    -e '/4. <i>The Church Doctrine as presented/s|^|</div3><div3 title="4. The Church Doctrine as presented by the Council of Nice.">|' \
+    -e '/5. <i>Points decided by these Councils/s|^|</div3><div3 title="5. Points decided by these Councils.">|' \
+    -e '/6. <i>Examination of the Nicene Doctrine/s|^|</div3><div3 title="6. Examination of the Nicene Doctrine.">|' |
+tr '\r' '\n' \
+    > $book.imp
+#
+# <span> replacements.
+if [ "$stage" -ge 1 ] ; then
+    sed < $book.imp \
+	-e 's|<span class="unclear" id="[^"]\+">\([^<]\+\)</span>|\1|g' \
+	-e 's|<span class="sc" id="[^"]\+">\([^<]\+\)</span>|<b>\1</b>|g' \
+	-e 's;<span style="font-size:\(xx-\)\?large" id="[^"]\+">\([^<]\+\)</span>;<h1>\1</h1>;g' \
+	-e 's|<span style="font-size:medium" id="[^"]\+">\([^<]\+\)</span>|<h2>\1</h2>|g' \
+	-e 's|<span style="font-size:smaller" id="[^"]\+">\([^<]\+\)</span>|<font size="-1"><b>\1</b></font>|g' \
+	-e 's|<span lang="LA" style="font-style:italic" id="[^"]\+">\([^<]\+\)</span>|<i>\1</i>|g' \
+	-e 's;<span lang="\(DE\|FR\|LA\)"[^>]\+>;;g' \
+	-e 's;<span lang="EL" class="Greek" id="[^"]\+">;;g' \
+	-e 's;<span lang="HE" class="Hebrew" id="[^"]\+">;;g' \
+	-e 's;<span class="\(Hebrew\|Greek\)">;;g' \
+	-e 's;</span>;;g' \
+	> $book.imp.2
+    mv $book.imp.2 $book.imp
+fi
+#
+# basic structuring.
+if [ "$stage" -ge 2 ] ; then
+    sed < $book.imp \
+	-e 's|<div1 title="\([^"]\+\)"[^>]*>|### 1 \1|' \
+	-e 's|<div2 title="\([^"]\+\)"[^>]*>|### 2 \1|' \
+	-e 's|<div3 title="\([^"]\+\)"[^>]*>|### 3 \1|' \
+	-e 's|<div4 title="\([^"]\+\)"[^>]*>|### 4 \1|' \
+	-e 's|</div[1234]>||g' \
+	-e 's| *</div>|<br />|' \
+	-e 's|<div style="margin[^>]\+>|<br />|' \
+	-e 's;<p class="\(center\|normal\|continue\)"[^>]\+>;<p />;g' \
+	-e 's;<p style="margin-left:[^>]\+>;<br />;g' \
+	-e 's;<p class="bref">;;g' \
+	-e 's;<p class="bbook">;==BOOK== ;g' \
+	-e 's;</p>;;g' \
+	-e 's;</\?\(table\|colgroup\|tr\)[^>]*>;;g' \
+	-e 's;<col style[^>]\+>;;g' \
+	-e 's;<th[^>]\+>;<br />;g' \
+	-e 's;</th>;;g' \
+	-e 's;<td [a-z]\+=[^>]\+>\([0-9]\+\|<b>page</b>\)</td>;;g' \
+	-e 's;<td [a-z]\+=[^>]\+>Â\(.\+\)</td>;<br />Â\1;g' \
+	-e '/^<br \/>..$/d' \
+	-e '/^<br \/><h1><\/h1>$/d' \
+	-e 's;^<br /><h2>;<h2>;' \
+	-e 's;<td [a-z]\+=[^>]\+>\(.\+\)</td>;\1;g' \
+	-e 's;<td [a-z]\+=[^>]\+>\|</td>;;g' \
+	-e 's|<h\([0-9]\)[^>]\+>|<h\1>|g' \
+	-e 's;<note[^>]\+>;<note>;g' \
+	-e 's;<br />CHAPTER\(.\+\);<p /><b>CHAPTER\1</b>;g' \
+	-e 's;<br />INTRODUCTION.;<p /><h2>INTRODUCTION.</h2>;g' \
+	-e '/^[ 	]*$/d' \
+	> $book.imp.2
+    mv $book.imp.2 $book.imp
+fi
+#
+# import keys.
+if [ "$stage" -ge 3 ] ; then
+    case "${PWD##*/systheo}" in
+	1) volume=I ;;
+	2) volume=II ;;
+	3) volume=III ;;
+	4) volume=IV ;;
+    esac
+    title1=''
+    title2=''
+    title3=''
+    title4=''
+    cat $book.imp |
+    while read hash depth content ; do
+	case "$hash" in
+	    '###')
+		case "$depth" in
+		    1)  title1="Volume $volume/$content"
+			title2=''
+			title3=''
+			title4=''
+			echo '$$$'"/$title1"
+			;;
+		    2)  title2="$content"
+			title3=''
+			title4=''
+			echo '$$$'"/$title1/$title2"
+			;;
+		    3)  title3="$content"
+			title4=''
+			echo '$$$'"/$title1/$title2/$title3"
+			;;
+		    4)  title4="$content"
+			echo '$$$'"/$title1/$title2/$title3/$title4"
+			;;
+		esac
+		;;
+	    *)
+		echo "$hash" "$depth" "$content"
+		;;
+	esac
+    done > $book.imp.2
+    mv $book.imp.2 $book.imp
+fi
+#
+if [ "$stage" -ge 4 ] ; then
+#    inIndex=no
+#    thisbook=xxx
+#    cat $book.imp |
+#    while read BOOK stuff ; do
+#	if [ "$inIndex" = no ] ; then
+#	    echo "$BOOK" "$stuff"
+#	else
+#	    case "$BOOK" in
+#		
+#	    esac
+#	fi
+#    done > $book.imp.2
+    sed < $book.imp \
+	-e '/^\$\$\$\/Volume .\+\/Indexes/,$d' \
+	> $book.imp.2
+    mv $book.imp.2 $book.imp
+fi
+#
+if [ "$stage" -ge 5 ] ; then
+    sed < $book.imp \
+	-e 's;^[ 	]*;;g' \
+	-e '/^$/d' \
+	-e 's; \+$;;' \
+	-e 's;$; ;' \
+	-e '/^\$\$\$/s; $;;' \
+	> $book.imp.2
+    mv $book.imp.2 $book.imp
+fi
+if [ "$stage" -ge 6 ] ; then
+    imp2gbs $book.imp
+    chmod go+r $book.*
+fi
+#
+exit 0

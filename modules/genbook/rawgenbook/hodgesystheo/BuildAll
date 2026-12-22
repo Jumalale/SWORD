@@ -1,0 +1,14 @@
+#!/bin/sh
+#
+# Building a final, single module out the 4 separate volumes.
+# Invokes BuildModule on individual volumes, then glops 'em together.
+#
+for i in 1 2 3 4 ; do
+    echo $i
+    ( cd systheo$i ; ../BuildModule -5 )
+done
+cat systheo?/systheo?.imp > systheo.imp
+imp2gbs systheo.imp
+chmod go+r systheo.*
+#
+exit 0

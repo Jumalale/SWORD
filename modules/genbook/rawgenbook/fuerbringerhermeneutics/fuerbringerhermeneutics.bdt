@@ -1,0 +1,637 @@
+
+<h1 style="text-align:center">Theological Hermeneutics</h1>
+<h2 style="text-align:center">An Outline for the Classroom</h2>
+<h3 style="text-align:center">Ludwig Ernst Fuerbringer</h3>
+<p style="text-align:center">
+<a name="1"></a>     
+St. Louis, Mo. 
+ </p><p style="text-align:center">
+CONCORDIA PUBLISHING HOUSE 
+ </p><p style="text-align:center">
+1924 
+ </p><p style="text-align:center">
+Reprinted 2007 by scholia.net. Provided that copies of this e-book are complete, made without changes, and given as gifts, permission to copy is granted by scholia. You are, in fact, encouraged to do so.
+ </p><p style="text-align:center">
+Public Domain. 
+ </p><p style="text-align:center">
+ ThML and Unicode conversion by Brian J Dumont, 2024, who claims no copyright on that portion of the work.  In this unicode conversion, the Greek conversion was semi-automated, in that the source pdf held the Greek text in ascii and used "Microsoft Symbol" font, a typical method of the late 1990s and very early 2000's.  The Hebrew seems encoded similarly, but the font mapping used was unknown.  Thus, most of the Hebrew "conversion" was really a recreation, comparing to both the source pdf and an available online scan of the work.  This may have caused errors, especially as I can't read Hebrew.  Those with that skill set are asked to contact me with any corrections at bsword at thedumonts dot org
+</p><p>
+Note that available scans of the 1924 printing display no copyright notice.
+<pb n="1"/><a name="2"></a>     
+<pb n="2"/> <a name="3"></a> 
+</p>
+
+<h1 style="text-align:center">Theological Hermeneutics</h1>
+<h2 style="text-align:center">INTRODUCTION</h2>
+ 
+ 
+<h3 style="text-align:center">§ 1.</h3>
+ <p>
+       Biblical or theological Hermeneutics (ἡ ἑρμηνευτική, <i>sc.</i> τέκνη, <i>hermeneutica, sc. ars</i>) is the name applied to that branch of theology in which the principles and rules are set forth by means of which we may discover the true sense of Scripture and give a correct exposition of the meaning which the Holy Spirit has laid down in the words of Scripture. The name “hermeneutics” is derived from ἑρμηνεύειν, to explain, expound, interpret, translate. <scripRef passage="Luke.24.27">Luke 24, 27</scripRef>; <scripRef passage="John.1.38 John.1.41-John.1.42">John 1, 38. 41. 42</scripRef>; <scripRef passage="John.9.7">9, 7</scripRef>; <scripRef passage="Acts.9.36">Acts 9, 36</scripRef>; <scripRef passage="1Cor.14.13">1 Cor. 14, 13</scripRef>. Hermeneutics is a branch of exegetical theology and holds the same relation to exegesis as theory does to practise. 
+ </p>
+<h3 style="text-align:center">§ 2.</h3>
+ <p>
+       The principles and rules of interpretation must not be fixed arbitrarily. They are included in the general laws of human thought and expression. Above all, these principles and rules are based upon the <i>nature, form, </i>and <i>purpose</i> of Holy Writ. 
+        </p><p>
+        NOTE 1.      The Scriptures are the revelation of God set forth in human language. <scripRef passage="2Tim.3.16">2 Tim. 3, 16</scripRef>; <scripRef passage="2Pet.1.21">2 Pet. 1, 21</scripRef>; <scripRef passage="1Cor.2.13">1 Cor. 2, 13</scripRef>; <scripRef passage="2Thess.2.15">2 Thess. 2, 15</scripRef>. For this reason the exegete must accept the Biblical doctrine of inspiration, of the inerrancy of Scripture, and of the divine origin of its contents. <scripRef passage="Ps.119.160">Ps. 119, 160</scripRef>; <scripRef passage="John.10.35">John 10, 35</scripRef>; <scripRef passage="John.8.31-John.8.32">8, 31. 32</scripRef>; <scripRef passage="John.17.17">17, 17</scripRef>.         
+        </p><p>
+        NOTE 2.      Regarding their <i>form</i>, the Scriptures are a collection of books written at different times and in various places by different authors, under divers circumstances, for various purposes, and in different languages. In their composition the laws of human speech in general and, especially, the rules of the Hebrew and Greek languages were observed; and the so-called historical circumstances connected with their origin wielded a certain influence upon the form and structure of the various books. For this reason correct Biblical exegesis must be both grammatical and historical, and the purpose of Biblical Hermeneutics is to establish principles and rules for such grammatico-historical exposition.         
+        </p><p>
+        NOTE 3.      Regarding their <i>purpose</i>, the Scriptures are a guide to our salvation. <scripRef passage="2Tim.3.15">2 Tim. 3, 15</scripRef>; <scripRef passage="John.5.39">John 5, 39</scripRef>; <scripRef passage="Luke.11.28">Luke 11, 28</scripRef>. For this reason the exposition of Scripture, for which Hermeneutics lays down the necessary rules, must be not only grammatically and historically correct, but also be truly theological and must agree with the purpose of all <pb n="3"/> <a name="4"></a> theological activity. Hermeneutics is a “<i>habitus practicus </i>θεόσδοτος<i> ad sensum Sacrae Scripturae inveniendum atque aliis demonstrandum . . . ad salutem hominum Deique honorem</i>.” (C. G. Hofmann, <i>Institutiones Theologiae Exegeticae, </i>p. 1.) <scripRef passage="Heb.5.14">Heb. 5, 14</scripRef> (ἕξις<i>, habitus, </i>aptitude); <scripRef passage="1Tim.4.16">1 Tim. 4, 16</scripRef>; <scripRef passage="2Tim.3.17">2 Tim. 3, 17</scripRef>; <scripRef passage="2Cor.2.16">2 Cor. 2, 16</scripRef>; <scripRef passage="2Cor.3.5-2Cor.3.6">3, 5. 6</scripRef>; <scripRef passage="Acts.18.24-Acts.18.28">Acts 18, 24-28</scripRef>; <scripRef passage="1Pet.4.11">1 Pet. 4, 11</scripRef>; <scripRef passage="1Cor.10.31">1 Cor. 10, 31</scripRef>. (Walther, <i>Pastoraltheologie,</i> p. 2; <i>Brosamen, </i>pp. 329-331.) 
+</p> 
+<h3 style="text-align:center">§ 3.</h3>
+ <p>
+       Since the Scriptures are clear in themselves and may be understood even by simple minds, the absolute necessity of Hermeneutics as a special branch of theology cannot be maintained. <scripRef passage="Ps.19.8-Ps.19.9">Ps. 19, 8. 9</scripRef>; <scripRef passage="Ps.119.105">Ps. 119, 105</scripRef>; <scripRef passage="2Tim.3.15">2 Tim. 3, 15</scripRef>; <scripRef passage="2Pet.1.19">2 Pet. 1, 19</scripRef>. (Luther, V, 334-338; XVIII, 1293. 1681-1684. 1742; X, 473.) On the other hand, Hermeneutics must not be regarded as superfluous. The study of Hermeneutics is very helpful to the theologian in his capacity of exegete, because it shows him how to go about his work systematically. Its principles help him to avoid exegetical errors; they aid him in substantiating his exposition of Scripture and in reassuring himself and others that he has proceeded correctly in expounding the Scriptures; they also serve him as a standard whereby he may test and judge the methods and results of other exegetes. <scripRef passage="Acts.18.28">Acts 18, 28</scripRef>; <scripRef passage="Titus.1.19">Titus 1, 19</scripRef>. [sic <scripRef passage="Titus.1.9">1, 9?</scripRef>] (Proper use of commentaries.) 
+ </p>
+<h3 style="text-align:center">§ 4.</h3>
+  <p>
+       A theologian, however, in order to have the proper exegetical qualifications, must not be satisfied with a knowledge of the correct principles and rules of Hermeneutics. He must also have a good reasoning power, a keen judgment, a faithful memory, a knowledge of the original languages of the Bible; he should possess a certain measure of rhetorical, archeological, and historical knowledge; he must be thoroughly familiar with the doctrines contained in the divine revelation; and he must be truly enlightened by the Spirit of God and be a true Christian at heart.  
+        </p><p>
+       NOTE 1.      Luther speaks very emphatically on the necessity of a good knowledge of the Biblical languages: X, 468-475; XIX, 1336; XXII, 6. <i>Lehre und Wehre,</i> 31 (1885), 361: <i>Vom Schriftstudium der Theologen;</i> 64 (1918), 161: <i>Die offene Bibel.</i>         NOTE 2.      The necessity of spiritual enlightenment through regeneration is shown in the following Bible passages: <scripRef passage="Ps.119.18">Ps. 119, 18</scripRef>; <scripRef passage="2Cor.4.6">2 Cor. 4, 6</scripRef>; <scripRef passage="1Cor.2.14">1 Cor. 2, 14</scripRef>; <scripRef passage="Isa.66.2">Is. 66, 2</scripRef>; <scripRef passage="Ps.119.16 Ps.119.24 Ps.119.35 Ps.119.47  Ps.119.70  Ps.119.117">Ps. 119, 16. 24. 35. 47. 70. 117</scripRef>. Cp. Luther, XVIII, 1683; VIII, 37; XIII, 1898; XIV, 434-437. (<i>Oratio, meditatio, tentatio faciunt theologum.</i>) Baier, ed. Walther, I, 169-171. (<i>Claritas Scripturae externa et interna; notitia literalis seu historica et notitia salutaris seu fidei.</i>) <pb n="4"/> <a name="5"></a> 
+</p>
+
+<h2 style="text-align:center">PART I.</h2> 
+<h2 style="text-align:center">Establishing the Text.</h2> 
+<h2 style="text-align:center">Biblical Criticism.</h2> 
+
+ 
+<h3 style="text-align:center">§ 5.</h3>
+ <p>
+       The text for the interpretation of which theological Hermeneutics must lay down principles and rules is comprised in the canonical writings of the Old and the New Testament. These writings originated during the period of the Old Covenant and in the first century of the New Covenant.  
+        </p><p>
+NOTE.        The terms ἡ παλαιὰ διαθήκη, ἡ καινὴ διαθήκη, are taken from Scripture. <scripRef passage="Matt.26.28">Matt. 26, 28</scripRef>; <scripRef passage="2Cor.3.14">2 Cor. 3, 14</scripRef>. In like manner the term κανών, in the sense of rule, standard (not in the sense of <i>ordo, numerus,</i> list, catalog), is based upon Scripture. <scripRef passage="Gal.6.16">Gal. 6, 16</scripRef>. Already in the writings of Eusebius we find the expression τῆς καινῆς διαθήκης γραφάς<i>. </i>(<i>Hist. Eccles. </i>III, 25.)  Athanasius says of the <i>Shepherd </i>of Hermas: μὴ ὂ ἐκ τοῦ κανόνος (<i>De Decr. Syn. Nic.; </i>St. Louis ed., p. 33), and the Council of Laodicea, about 360, resolved (No. 59): 
+ὃτι ου᾽ δεῖ ἰδιωτικοὺς ψαλμοῦς λέγεσθαι ἐν τῇ ἐκκλησίᾳ οὐδὲ ἀκανόνιστα βιβλία, ἀλλὰ μόνα τὰ κανονικὰ τῆς καινῆς καὶ παλαιᾶς διαθήκης. (Lauchert<i>, Die Canones der wichtigsten altkirchlichen Konzilien,</i> p. 78.) 
+ </p>
+<h3 style="text-align:center">§ 6.</h3>
+ <p>
+       The exegete must for this reason, first of all, endeavor to ascertain the original form of the text. (Textual criticism, verbal criticism, lower criticism.)  
+        </p><p>
+NOTE 1.      Luther already realized the necessity of textual criticism, IX, 
+1086; VIII, 1719. 1849. 1852; XIV, 600; but especially in modern times this point has been emphasized and stressed. 
+        </p><p>
+NOTE 2.      The authenticity, the integrity, and the canonicity of the Holy 
+Scriptures, also considered a part of Biblical criticism (literary criticism, historical criticism, higher criticism), are usually treated in Biblical Introduction, or Isagogics. 
+</p>
+<h3 style="text-align:center">§ 7.</h3>
+ <p>
+       The original manuscripts of all the books of the Bible were lost in ages long past, and none of the old copies now extant can be considered correct in every detail. Nevertheless, the sacred text has been handed down to us complete, 
+        </p><p>
+<pb n="5"/> 
+
+<a name="6"></a>without any omissions, and may be found in the sources which are at hand for textual criticism.  
+        </p><p>
+NOTE 1.      These sources are: 1) the existing manuscripts of the entire 
+Testaments and of portions of them; 2) the ancient translations (Septuagint, Peshito, Vulgate, and others); 3) the writings of the Church Fathers containing quotations from the Scriptures, and also their other writings, from which one may draw a conclusion as to the correct form of the text. For the text of the Old Testament also the New Testament, the Targums, the Talmud, and rabbinical writings are to be considered. 
+        </p><p>
+ NOTE 2.      These sources, however, are not of equal value. The value of the 
+manuscripts is determined largely by the following circumstances: whether they are old or of comparatively recent date, whether they belong to the better or less accurate groups, whether they were written carefully or carelessly, whether they were copied by learned or unlearned men, whether they were made from a good or from a poor copy. As to the comparative value of the translations, much depends upon whether they are literal or free; with regard to patristic quotations, whether the Church Fathers wrote Greek or Latin, whether they quoted from the written text or cited from memory, whether they used the original text or a translation, and whether their writings are of an exegetical and polemical or of a homiletical and ascetic nature. 
+        </p><p>
+ NOTE 3.      Modern conjectural criticism, which endeavors to go beyond the 
+existing sources and undertakes to make alterations in the text by offering conjectures, cannot be justified; for, in the first place, there is sufficient source-material at hand; secondly, we must adhere to the text transmitted to us as long as it cannot positively be proved to be false. (P. Ewald changes κτίσει, <scripRef passage="Col.1.23">Col. 1, 23</scripRef>, into κλίσει ; R. Harris, ἐν ᾧ, <scripRef passage="1Pet.3.19">1 Pet. 3, 19</scripRef>, into Ἑνώχ; Klostermann,  
+קטן
+, <scripRef passage="1Sam.2.10">1 Sam. 2, 10</scripRef> into a supposed reference to the material = <i>Kattun</i>; Budde, 
+׳יַשְׂכִּיﬥ
+, <scripRef passage="Isa.52.13">Is. 52, 13</scripRef>, into 
+ישְׂרׇאֵל
+        </p><p>
+ NOTE 4.      There are several thousand manuscripts of the Old Testament, the 
+oldest of which have come down to us from the ninth and tenth centuries A. D. (Codex Prophetarum Posteriorum in Petrograd 916/17). They may be divided into two classes: 1) synagog rolls and 2) private manuscripts. The former contain — lawfully — only the Thorah and were written, according to strict rules, in the usual square characters on rolls of parchment; they have neither vowels nor accents; some space, however, was allowed between each word and section. The greatest possible care was exercised in writing them, and they were very closely compared with exact copies; consequently they contain a uniform text. The private manuscripts comprise, besides the Thorah, also most of the other books of the Old Testament. They, too, were written in square Hebrew characters upon parchment or paper cut into squares and folded. The later manuscripts were written in rabbinical cursive letters with decorated letters and spaces between the different books. They contain the Masora Magna and Parva and often include also a Targum and various rabbinical and critical remarks. Variations in the Old Testament text are comparatively few. (<i>Kethib</i> and <i>Qere.</i>) 
+         </p><p>
+
+<pb n="6"/> 
+
+<a name="7"></a>
+NOTE 5.      There are approximately 4,000 manuscripts of the New Testament 
+and of parts of it (about 160 majuscule, or capital-letter manuscripts; about 2,290 minuscule, or small-letter manuscripts; about 1,540 lectionaries). The oldest of these were written between the fourth and tenth centuries (Codex Vaticanus, B, in the fourth century; Codex Sinaiticus; a, in the fourth or fifth; Codex Alexandrinus, A, in the fifth); they are all written with uncial, or capital, letters, without either accents, aspirates, and iota subscriptum, or punctuation and division of words or sections (<i>scriptio continua</i>). The later and more numerous manuscripts are in cursive letters and contain accents, as well as marks of punctuation and division. Some of them also contain comments (<i>codices mixti</i>) or a translation (<i>codices bilingues</i>), particularly a Latin translation (<i>codices Graeco-Latini</i>); some of them were rewritten at a later date (<i>codices rescripti</i>, palimpsests, Codex Ephraemi, C). The number of variant readings in the New Testament text is very large and is usually estimated to be between 50,000 and 150,000. This, however, does not indicate that it is very difficult or perhaps even impossible to establish the text. By far the greater number of these variant readings can be traced to errors in copying. The remaining variant readings very seldom materially change the sense, whichever reading one may follow. Not a single doctrine of faith would be lost or changed even in a very small degree if one were to use the poorest manuscripts for determining the text. (Adducing variant readings when treating the doctrine of the inspiration of the Bible is entirely beside the mark.) 
+ </p>
+<h3 style="text-align:center">§ 8.</h3>
+  <p>
+       The variant readings now found in the manuscripts were caused by the copyists either unintentionally or intentionally. 
+ </p>
+<h3 style="text-align:center">§ 9.</h3>
+  <p>
+       Unintentional alterations of the original text are due to the fact that copyists misread the text or failed to hear distinctly what was dictated; or they are due to slips of memory or failure to understand the text. 
+        </p><p>
+ NOTE 1.      Through superficial reading of the text it could easily happen that 
+certain letters were mistaken for similar characters; for example, in the Hebrew 
+ב
+and 
+כ
+, 
+ד
+and 
+ר
+, 
+ה 
+and 
+ח
+, 
+ב
+and 
+מ
+, 
+י
+and
+ו
+, while in the Greek it was easy to confuse Λ, Δ, and Α, Ο and Θ ,  Π, Ν, and Μ, Τ and Ψ, μ, χ, and η, ρ and σ. Compare the Hebrew text in <scripRef passage="Neh.12.3">Neh. 12, 3</scripRef> and note 
+שְכַנְיָה
+instead of 
+שְׁבַנְיָה
+, v. 14; 10, 4 (6); <scripRef passage="1Sam.6.18">1 Sam. 6, 18</scripRef>, 
+אָבֵל
+instead of 
+אֶבֶן
+vv. 14. 15; <scripRef passage="1Chr.11.27">1 Chron. 11, 27</scripRef>, 
+הַהֲרו֗רִי
+instead of  
+הַהֲרדׅׄי
+ , <scripRef passage="2Sam.23.25">2 Sam. 23, 25</scripRef>; <scripRef passage="Judg.7.1">Judg. 7, 1</scripRef>. Most probably many of the variant readings with regard to numbers may be explained in the same way, since letters were used to represent numbers. <scripRef passage="2Chr.22.2">2 Chron. 22, 2</scripRef>: 42 ( 
+מ
+= 40) instead of 22 ( 
+כ
+= 20 ), <scripRef passage="2Kgs.8.26 2Kgs.8.17">2 Kings 8, 26. 17</scripRef>; <scripRef passage="2Sam.24.13">2 Sam. 24, 13</scripRef>: 7 (
+ז
+) instead of 3 (
+ג
+), <scripRef passage="1Chr.21.12">1 Chron. 21, 12</scripRef>. — In the Greek text note <scripRef passage="Rom.12.13">Rom. 12, 13</scripRef> μνείαις instead of χρείαις ; <scripRef passage="1Tim.3.16">1 Tim. 3, 16</scripRef> ὃς instead of θεός (in this instance we must take into consideration the abbreviation <note>BJDFIX</note>ΘϹ = θεός in uncial writing). Because the old manuscripts were written with uncial <pb n="7"/> <a name="8"></a>letters <i>serie continua</i>, the last letter of a word may easily, by mistake, have become the first letter of the following word: <scripRef passage="1Thess.2.7">1 Thess. 2, 7</scripRef>, ἐγενήθημεν νήπιοι instead of ἤπιοι ; or words may have been omitted or added, <scripRef passage="Luke.9.49">Luke 9, 49</scripRef>, ἐκβάλλοντα τὰ instead of ἐκβάλλοντα ; or the letters may have been transposed, so that a word similar in spelling, but wholly different as to meaning resulted; <scripRef passage="Mark.14.65">Mark 14, 65</scripRef> 
+ἔβαλλον instead of ἒλαβον. It was easily possible for the eye to pass from the beginning or ending of words to another similar beginning or ending, in consequence of which certain parts of the text were omitted. Cp. Matt. 23, where v. 14 is missing in good manuscripts; <scripRef passage="1John.2.23">1 John 2, 23</scripRef>, where the words ὁ ὁμολογῶν τὸν υἱὸν καὶ τὸν πατέρα ἔχει are read in good manuscripts, but omitted in later copies (ὁμοιόαρκτον and ὁμοιοτέλευτον). 
+        </p><p>
+ NOTE 2.      Whenever the text was dictated, mistakes were possible on 
+account of poor enunciation on the part of the person dictating, or because the writer was careless and inexact in writing, so that certain words were interchanged with others of similar sound. Such mistakes also occurred in plain copy-work in which the copyist read the text before him and repeated the words aloud while he wrote them down. Undoubtedly also differences in pronunciation were responsible for some mistakes (etacism and itacism). <scripRef passage="2Sam.17.25">2 Sam. 17, 25</scripRef>, 
+יׅשְׂרְאֵלׅי
+instead of 
+יׅשְׁמְעֵלׅי
+, <scripRef passage="1Chr.2.17">1 Chron. 2, 17</scripRef>; <scripRef passage="1Sam.17.34">1 Sam. 17, 34</scripRef>, 
+זֶה
+, instead of 
+שֶׂה
+; <scripRef passage="1Sam.2.3">1 Sam. 2, 3</scripRef>, 
+לאׄ
+instead of 
+לוׄ
+. In the New Testament we find that the pronouns 
+ἡμεῖς and ὑμεῖς were interchanged or mistaken for each other in all the grammatical cases; the same is true of ο and ω, and in consequence of this fact the indicative and subjective moods were interchanged. Compare also <scripRef passage="Matt.11.16">Matt. 11, 16</scripRef>, where ἑταίροις is read instead of ἑτέροις ; <scripRef passage="Rom.2.17">Rom. 2, 17</scripRef>, ἲδε instead of εἰ δέ; <scripRef passage="1Tim.5.21">1 Tim. 5, 21</scripRef>, πρόσκλησιν instead of πρόσκλισιν. 
+        </p><p>
+ NOTE 3.      Sometimes the copyist would read a number of words and then 
+try to keep them in mind while he wrote them down; but occasionally words slipped from his memory, and thus mistakes ensued. This accounts for transpositions, omissions, and other mistakes that occurred especially in the listing of names and numbers; in the same way synonymous words and phrases were often transposed, as well as whole verses. <scripRef passage="2Sam.15.7">2 Sam. 15, 7</scripRef>, 
+אַרְבָּﬠׅיס שׇׁנׇה
+instead of 
+אַרְבַּﬠ שׇׁנׅיס
+(Septuagint and Peshito); <scripRef passage="2Sam.22.7">2 Sam. 22, 7</scripRef>, 
+אֶקְרׇא
+and <scripRef passage="Ps.18.7">Ps. 18, 7</scripRef>, 
+אֲשַׁוֵּﬠַ
+; <scripRef passage="Gen.46.20">Gen. 46, 20</scripRef>, where the Septuagint has five additional names ( cf. also v. 27 according to the Septuagint and <scripRef passage="Acts.7.14">Acts 7, 14</scripRef>); <scripRef passage="1Chr.7.28">1 Chron. 7, 28</scripRef> (6, 13) omits the name of the first-born, Joel; cp. v. 33 (18) and <scripRef passage="1Sam.8.2">1 Sam. 8, 2</scripRef>. In the Hebrew manuscripts 
+יְהוׇֹה
+and 
+אֲדׂנׇי
+are sometimes interchanged, and in approximately 180 passages the Septuagint has a different name for God than is to be found in the Masoretic text. Note in the New Testament: <scripRef passage="John.16.22">John 16, 22</scripRef>, λύπην μὲν νῦν instead of νύν μὲν λύπην; <scripRef passage="Heb.2.14">Heb. 2, 14</scripRef>, σαρκὸς καὶ αἵματος instead of αἵματος καὶ σαρκός; <scripRef passage="Acts.20.28">Acts 20, 28</scripRef>, κυρίου instead of θεοῦ; <scripRef passage="1Pet.3.13">1 Pet. 3, 13</scripRef>, μίμηται instead of ζηλωταί; <scripRef passage="Luke.13.31">Luke 13, 31</scripRef>, ἡμέρᾳ instead of ἵρᾳ; <scripRef passage="Matt.22.37">Matt. 22, 37</scripRef>, εἶπεν instead of ἔφη. Interchanges were especially numerous among the prepositions (ἐκ and ἀπό, εἰς and πρός) and the particles ( καί, μέν, δέ, οὖν ); and the article was often omitted. 
+        </p><p>
+ NOTE 4.      Errors of intellect appear in the incorrect parting or joining of 
+words following one another, which easily happened in <i>scriptio continua</i>. Such errors <pb n="8"/> <a name="9"></a>also occur wherever abbreviations and letters denoting numerals were incorrectly understood and interpreted; explanatory remarks and glosses on the margin of the text were sometimes taken into the body of the text; also introductory words from the lectionaries. Note <scripRef passage="Ezek.42.9">Ezek. 42, 9</scripRef>,
+וּמִתַּחַתהַ
+, where 
+הַ
+should be taken as the article belonging to the following word; <scripRef passage="Ps.31.7">Ps. 31, 7</scripRef>,
+שׇׂנֵאתִי
+instead of 
+שׇׂנֵאתׇ י
+( 
+י
+= 
+יְהוׇֹה
+
+); <scripRef passage="Phil.1.1">Phil. 1, 1</scripRef>, συνεπισκόποις instead of σὺν ἐπισκόποις ; <scripRef passage="Gal.1.9">Gal. 1, 9</scripRef>, προείρηκα μέν instead of προειρήκαμεν; <scripRef passage="Rom.12.11">Rom. 12, 11</scripRef>, καιρῷ instead of κυρίῳ (κ, = καί, κ,ρω, κσ = κύριος, κρω ); <scripRef passage="1Tim.3.16">1 Tim. 3, 16</scripRef>, 
+ὅς instead of θεός ( <note>BJDFIX</note>ΘϹ = θεός ); <scripRef passage="2Sam.24.13">2 Sam. 24, 13</scripRef>: 7 ( z ) instead of 3 ( g ), <scripRef passage="1Chr.21.12">1 Chron. 21, 12</scripRef>. <scripRef passage="Ezek.46.22">Ezek. 46, 22</scripRef>, 
+מְהֻקְצׇאוֹת
+very likely is a gloss; the same is probably true of <scripRef passage="Rom.8.28">Rom. 8, 28</scripRef>,  
+ὁ θεός, while <scripRef passage="Luke.7.31">Luke 7, 31</scripRef>, εἶπε δὲ ὁ κύριος, is an introductory phrase. By some mistake of a copyist we read 
+אִישׁ חַי
+instead of 
+חַיִל
+in <scripRef passage="2Sam.23.20">2 Sam. 23, 20</scripRef>. 
+        </p><p>
+ NOTE 5.      Some variant readings are of such a nature that several 
+explanations regarding their origin are possible (<scripRef passage="1Tim.3.16">1 Tim. 3, 16</scripRef>, ὅς instead of θεός, either an error due to careless reading or an error of intellect). As a general rule, therefore, such readings whose origin may be accounted for in one or the other way are to give place to readings whose origin it is hard or well-nigh impossible to explain. (<i>Lectio difficilior vulgatiori praeferatur.</i>) 
+</p> 
+<h3 style="text-align:center">§ 10.</h3>
+  <p>
+Intentional changes of the text in the manuscripts of the Old Testament can 
+be proved in but very few cases. In the manuscripts of the New Testament, however, variant readings may often be found which aim either to correct the language, or to elucidate and embellish it, to improve the orthography, to eliminate historical and harmonistic difficulties and dogmatic objections, or to solve seeming contradictions. 
+         </p><p>
+
+NOTE 1.      As examples of linguistic corrections note: <scripRef passage="Rev.4.1">Rev. 4, 1</scripRef>, λέγουσα instead of λέγων ; <scripRef passage="Mark.12.23">Mark 12, 23</scripRef>, where ὅταν ἀναστῶσι was omitted; <scripRef passage="Luke.1.64">Luke 1, 64</scripRef>, where ἐλύθη was added; <scripRef passage="Matt.15.32">Matt. 15, 32</scripRef>, ἡμέρας instead of ἡμέραι. 
+        </p><p>
+NOTE 2.      Corrections in orthography are found especially in proper nouns; 
+<scripRef passage="Matt.4.13">Matt. 4, 13</scripRef>, Ναζαρά, Ναζαράθ , Ναζαρέτ , Ναζαρέθ ; Καφαρναούμ , Καπερναούμ. Note also <scripRef passage="Phil.4.15">Phil. 4, 15</scripRef>, λήψεως , and λήμψεως ; <scripRef passage="Matt.25.36">Matt. 25, 36</scripRef>, ἤλθατε ανδ ἤλθετε. 
+        </p><p>
+ NOTE 3.      Historical criticism is apparent in <scripRef passage="Matt.27.9">Matt. 27, 9</scripRef>, where Ἱερεμίου 
+was either omitted or Zαχαρίου substituted; <scripRef passage="Mark.1.2">Mark 1, 2</scripRef>, τοῖς προφήταις instead of  Ἡσαῒᾳ τῷ προφήτη. 
+        </p><p>
+ NOTE 4.      The aim of harmonizing certain passages with others led to 
+intentional changes. In some manuscripts τρίτη is read for ἕκτη , <scripRef passage="John.19.14">John 19, 14</scripRef>, because of <scripRef passage="Mark.15.25">Mark 15, 25</scripRef>, and <i>vice versa</i>. <scripRef passage="Mark.16.9-Mark.16.20">Mark 16, 9-20</scripRef> was omitted  because  of  <scripRef passage="Mark.14.28">chap. 14, 28</scripRef>; <scripRef passage="Mark.16.7">16, 7</scripRef>; <scripRef passage="Matt.28.16">Matt. 28, 16</scripRef>; <scripRef passage="John.20.19">John 20, 19</scripRef>. In <scripRef passage="1Cor.11.24">1 Cor. 11, 24</scripRef>, λὰβετε, φάγετε was added because of <scripRef passage="Matt.26.26">Matt. 26, 26</scripRef>; <scripRef passage="Mark.14.22">Mark 14, 22</scripRef>. 
+        </p><p>
+<pb n="9"/> <a name="10"></a> NOTE 5.      Supposed dogmatic difficulties were the cause of textual changes. 
+Compare <scripRef passage="Luke.2.33">Luke 2, 33</scripRef>, where Ἰωσήφ replaces ὁ πατήρ ; <scripRef passage="John.7.39">John 7, 39</scripRef>, where δεδομένον or ἐπ΄ αὐτοῖς was added to οὔτω ἦν πνεῦμα. 
+         </p><p>
+NOTE 6.      Efforts were made to avoid seeming contradictions in <scripRef passage="Matt.23.35">Matt. 23, 35</scripRef> 
+by omitting υἱοῦ Βαραχίου, cp. <scripRef passage="2Chr.24.20">2 Chron. 24, 20</scripRef>; while in <scripRef passage="John.7.8">John 7, 8</scripRef> οὐκ was changed to οὔπω. 
+        </p><p>
+ NOTE 7.      Because of the manifest intention of some copyists to change the 
+text for this or that reason, the rule has been established to give preference to such readings as offer linguistic difficulties and exegetical problems over against the easier readings. Discretion, however, must be used in following this rule, and it should not be applied to nonsensical errors in writing or to impossible words and constructions. <scripRef passage="Luke.3.33">Luke 3, 33</scripRef>,  Ἀδμεὶν τοῦ  Ἀρνεί instead of  Ἀράμ; <scripRef passage="Eph.1.1">Eph. 1, 1</scripRef>, τοῖς οὖσιν without any designation of place (<i>Proclivi scriptioni praestat ardua. — Brevior lectio praeferenda est verbosiori.</i>) 
+ </p>
+
+<h2 style="text-align:center">PART II.</h2> 
+<h2 style="text-align:center">The Interpretation of the Text.</h2> 
+<h2 style="text-align:center">Biblical Hermeneutics.</h2> 
+
+<h3 style="text-align:center">§ 11.</h3>
+<p> 
+The Holy Scriptures were recorded in human language, and all Biblical 
+books have come down to us in the languages in which they were originally written. For this reason the exegete, in order to be able properly to expound the Biblical text, should have a full knowledge of the original languages of both the Old and the New Testament. 
+ </p>
+<h3 style="text-align:center">§ 12.</h3>
+ <p>
+For a full understanding of any language, and hence also of the original 
+languages of the Bible, it is necessary to know what the words of that language mean, and, furthermore, to understand the manner in which these words are placed together and connected with each other in sentences. (Substance and form of speech. Correct use of both lexicon and grammar.) 
+<pb n="10"/> 
+
+<a name="11"></a> 
+</p>
+<h3 style="text-align:center">§ 13.</h3>
+ <p>
+Every word has an original etymological meaning and a meaning in actual popular usage (<i>usus loquendi</i>). The etymological meaning may either have been retained in popular usage, or it may have been lost. 
+  </p>
+<h3 style="text-align:center">§ 14.</h3>
+ <p>
+The <i>etymological meaning</i> and the <i>usus loquendi</i> of a word may be 
+identical, or they may merely hold some relation to each other, either close or distant. 
+  </p>
+<h3 style="text-align:center">§ 15.</h3>
+ <p>
+Knowledge of the original meaning of words, according to their etymology, 
+very often is of practical value to the exegete; however, his first and chief aim should be to understand the meaning of words according to the <i>usus loquendi</i>, because in interpreting Scripture he always deals with words as they were actually used to convey a certain sense. 
+         </p><p>
+NOTE.        It is of practical value to know the etymology of a word in 
+<i>hapaxlegomena</i> (
+שִׁילהׁ
+<scripRef passage="Gen.49.10">Gen. 49, 10</scripRef>;  ἐπιούσιος, <scripRef passage="Matt.6.11">Matt. 6, 11</scripRef>; <scripRef passage="Luke.11.3">Luke 11, 3</scripRef>), and whenever etymology has influenced the common usage of any word. Oftentimes, too, etymology will show what viewpoint a certain idea is excellently expressed by a given word ( πίστις, <scripRef passage="Heb.11.1">Heb. 11, 1</scripRef>), or it will make clear why a certain word was chosen from several synonymous expressions (δοῦλος, διάκονος, ὑπηρέτης). It cannot, however, be maintained that in all cases the original meaning as established by etymology had any bearing upon the choice of a certain word; cf. διάκονοι, ὑπηρέται, <scripRef passage="1Cor.3.5">1 Cor. 3, 5</scripRef>; <scripRef passage="1Cor.4.1">4, 1</scripRef>. And there are many cases where a knowledge of the etymological sense will not aid in getting a deeper insight into the meaning of the words; cf. πατήρ, <scripRef passage="Rom.4.16">Rom. 4, 16</scripRef>; τέκνα, <scripRef passage="Eph.2.3">Eph. 2, 3</scripRef>. 
+ </p>
+<h3 style="text-align:center">§ 16.</h3>
+ <p>
+The exegete must cling to that meaning which a word most generally 
+carried in common usage (<i>significatus communis sive vulgaris, usus generalis</i>) unless there are sufficient reasons to compel him to accept some other meaning; for it is evident <i>a priori</i> that the speaker or writer would use his words in that <pb n="11"/> <a name="12"></a>sense in which those to whom he speaks or writes are accustomed to use them. (<i>Apology</i>, p. 282 § 9. Luther, XVIII, 1820-1823; XIX, 1312-1315; XX, 249. 910; III, 20, 21.) 
+         </p><p>
+NOTE.        A distinction should be made between <i>usus generalis</i> in the wider 
+and narrower sense. <i>Usus generalis</i> in the wider sense is the common use which has been made of a word in any language at all times and in all countries; <i>usus generalis</i> in the narrower sense is that use which was made of a word at a certain time or in a certain country or district. (Classical and Hellenistic Greek.)  
+</p> 
+<h3 style="text-align:center">§ 17.</h3>
+ <p>
+A special meaning of a word, differing from the <i>usus generalis</i>, is often 
+found in certain circles or with certain classes of men (<i>usus specialis</i>). Accordingly we may take it for granted that writers who belonged to such circles or classes of men, or who wrote for readers affiliated with them, employed certain words in such an <i>usus specialis</i>. Only for sufficient reasons we may deviate from this rule. 
+        </p><p>
+ NOTE 1.      Such an <i>usus specialis</i> is found in New Testament Greek on 
+account of the Hebrew influence upon the language (Hebraisms): <scripRef passage="Gal.2.6">Gal. 2, 6</scripRef>, πρόσωπον λαμβάνειν ; <scripRef passage="Matt.2.20">Matt. 2, 20</scripRef>, ζητεῖν τὴν ψυχήν ; προστιθέναι <i>cum inf.</i>, <scripRef passage="Luke.20.11-Luke.20.12">Luke 20, 11. 12</scripRef>; καὶ ἐγένετο . . . καί, <scripRef passage="Luke.8.1">Luke 8, 1</scripRef>. 
+        </p><p>
+ NOTE 2.      Such an <i>usus specialis</i> is also found in words that refer to a 
+certain science, art, or calling, etc., and which have therefore taken on a peculiar meaning: 3 John 13, κάλαμος, μέλαν; <scripRef passage="Eph.6.14">Eph. 6, 14</scripRef>, θώραξ ; <scripRef passage="Luke.2.1">Luke 2, 1</scripRef>, ἀπογράφεσθαι ; <scripRef passage="Rom.3.25">Rom. 3, 25</scripRef>, ἱλαστήριον .  
+</p>
+<h3 style="text-align:center">§ 18.</h3>
+<p> 
+Frequently we find that a writer employs, or a certain book of a writer 
+contains, words altogether or preponderantly in a certain sense, different from the <i>usus communis</i>. In the exposition of such a writing we must therefore take into consideration such an <i>usus specialis</i> and not deviate from such peculiar use of words, unless the context or some other standard hermeneutical rule argues against its acceptance. 
+         </p><p>
+NOTE 1.      In the New Testament some words obtained such a new <i>usus </i>
+<i>loquendi</i> because the inspired writers often had to designate such things as had never before been stated either in the classical writings of the Greeks or in the Septuagint ( “<i>sprachbildende Kraft des Christentums</i>”; Schleiermacher, <i>Hermeneutik und Kritik</i>, <pb n="12"/> <a name="13"></a>p. 68). As examples we may point out the following: εὐαγγέλιον, ἀπόστολος, ἐκκλησία (<i>usus communis</i>, however, in <scripRef passage="Acts.19.39">Acts 19, 39</scripRef>), βαπτίζειν (<i>usus communis</i>, <scripRef passage="Mark.7.4">Mark 7, 4</scripRef>), ἡ γραφή, οἱ ἐκλεκτοί, σάρξ, ὁ κύριος. Cremer, <i>Biblisch-theologisches Woerterbuch der neutestamentlichen Graezitaet</i>; v. Zezschwitz, <i>Profangraezitaet und biblischer Sprachgeist</i>. 
+        </p><p>
+ NOTE 2.      In order to ascertain the <i>usus loquendi specialis</i> of words in the 
+Holy Scriptures or in any single work of a Biblical author, it is necessary for the exegete, first of all, carefully to consider the book which he is investigating; in addition to this he should give careful study to other books by the same author, especially to those whose contents are in any way related to the one in question; then he should carefully examine all the other Biblical books that were written in the same language, and, finally, the Biblical books in general, in order to be able, by comparing all the various passages where a certain word occurs, to determine the sense of such word. Note the use which John makes of the word λόγος , <scripRef passage="John.1.1 John.1.14">John 1, 1. 14</scripRef>; <scripRef passage="1John.1.1">1 John 1, 1</scripRef>; <scripRef passage="Rev.19.13">Rev. 19, 13</scripRef>. Also note the different use of the word πίστις , <scripRef passage="Rom.3.28">Rom. 3, 28</scripRef>; <scripRef passage="Titus.2.10">Titus 2, 10</scripRef>; of χάρις , <scripRef passage="Rom.11.6">Rom. 11, 6</scripRef>; <scripRef passage="Rom.6.17">6, 17</scripRef>. (The use of concordances.) 
+</p>  
+<h3 style="text-align:center">§ 19.</h3>
+ <p>
+The sense of a certain word may also vary in this respect, that it may be 
+used either in a narrower or in a wider sense. Cf. γῆ, <scripRef passage="Matt.9.31">Matt. 9, 31</scripRef>; <scripRef passage="Matt.6.10">6, 10</scripRef>;  ἄγγελος, <scripRef passage="Luke.1.11">Luke 1, 11</scripRef>; <scripRef passage="Matt.11.10">Matt. 11, 10</scripRef>; ἀδελφός, <scripRef passage="Matt.10.2">Matt. 10, 2</scripRef>; <scripRef passage="Matt.12.46">12, 46</scripRef>; <scripRef passage="Matt.5.47">5, 47</scripRef>; <scripRef passage="Matt.18.15">18, 15</scripRef>; νόμος, <scripRef passage="Rom.3.20">Rom. 3, 20</scripRef>; <scripRef passage="Acts.25.8">Acts 25, 8</scripRef>; <scripRef passage="Rom.3.27">Rom. 3, 27</scripRef>. 
+ </p>
+<h3 style="text-align:center">§ 20.</h3>
+ <p>
+Furthermore, a word may be used either in its real meaning, or it may be 
+used figuratively. 
+        </p><p>
+NOTE 1.      Examples of metaphors may be found in <scripRef passage="Luke.13.32">Luke 13, 32</scripRef> and <scripRef passage="1Pet.2.5">1 Pet. 2, 5</scripRef>. 
+In explaining such metaphorical expressions, the exegete must, on the one hand, correctly understand the point of comparison, and, on the other hand, he should not carry the comparison beyond the point of comparison. <i>Ne tropus ultra tertium! </i>Cp. <scripRef passage="Rev.5.5">Rev. 5, 5</scripRef> and <scripRef passage="1Pet.5.8">1 Pet. 5, 8</scripRef>. 
+        </p><p>
+ NOTE 2.      The rule: <i>Ne tropus ultra tertium! </i>also applies to the extended 
+metaphor, or parable. Not all the details in a parable are to be explained. <scripRef passage="Luke.8.4-Luke.8.15">Luke 8, 4-15</scripRef>; <scripRef passage="Matt.20.1-Matt.20.16">Matt. 20, 1-16</scripRef>. (Luther, XI, 510.) 
+        </p><p>
+ NOTE 3.      As examples of metonymy compare <scripRef passage="Luke.2.30">Luke 2, 30</scripRef> (<i>effectus pro </i>
+<i>efficiente</i>); <scripRef passage="Acts.2.11">Acts 2, 11</scripRef> (<i>causa pro effectu</i>); <scripRef passage="Luke.22.20">Luke 22, 20</scripRef> (<i>continens pro contento</i>). 
+        </p><p>
+ NOTE 4.      Examples of synecdoche are found in <scripRef passage="John.19.42">John 19, 42</scripRef> (<i>totum pro </i>
+<i>parte</i>); <scripRef passage="John.1.14">John 1, 14</scripRef> (<i>pars pro toto</i>); <scripRef passage="Rom.11.7">Rom. 11, 7</scripRef> (<i>abstractum pro concreto</i>). 
+<pb n="13"/> 
+
+<a name="14"></a>
+        </p><p>
+NOTE 5.      A special and peculiar kind of tropes are the anthropomorphisms 
+and anthropopathisms of Holy Scripture, that is, figures of speech in which parts of the human body and properties and functions of the human soul are attributed to God. Examples may be found in the following passages: <scripRef passage="Ps.8.4">Ps. 8, 4</scripRef>; <scripRef passage="Ps.18.16">18, 16</scripRef>; <scripRef passage="Ps.34.16">34, 16</scripRef>; <scripRef passage="Ps.104.2 Ps.104.29-Ps.104.30">104, 2. 29. 30</scripRef>; <scripRef passage="Isa.30.30">Is. 30, 30</scripRef>; <scripRef passage="Isa.49.16">49:16</scripRef>; <scripRef passage="Nah.1.3">Nah. 1, 3</scripRef>; <scripRef passage="Deut.26.15">Deut. 26, 15</scripRef>. — <scripRef passage="Gen.6.6">Gen. 6, 6</scripRef> (<scripRef passage="1Sam.15.29">1 Sam. 15, 29</scripRef>); <scripRef passage="Gen.18.21">Gen. 18, 21</scripRef>; <scripRef passage="Gen.8.1">8, 1</scripRef>; <scripRef passage="Ps.13.2">Ps. 13, 2</scripRef>. — <scripRef passage="Gen.8.21">Gen. 8, 21</scripRef>; <scripRef passage="Gen.19.22">19, 22</scripRef>; <scripRef passage="Ps.104.32">Ps. 104, 32</scripRef>; <scripRef passage="Jer.31.26">Jer. 31, 26</scripRef>.   
+</p>
+<h3 style="text-align:center">§ 21.</h3>
+ <p>
+In the same manner as the meaning of a word may vary according as it is 
+used in a wider or in a narrower sense (§ 19), it may have a different meaning also when employed in a tropical sense. Compare σάρξ in <scripRef passage="Luke.24.39">Luke 24, 39</scripRef>; <scripRef passage="Rom.2.28">Rom. 2, 28</scripRef>; <scripRef passage="John.1.14">John 1, 14</scripRef>; <scripRef passage="John.3.6">3, 6</scripRef>. A word used only as copula must never be given a figurative meaning. (Luther, XX, 904-910. 985-992.) 
+  </p>
+<h3 style="text-align:center">§ 22.</h3>
+ <p>
+Every word in the Holy Scriptures can have only one intended meaning in 
+any one place and in any one relation. <i>Sensus literalis unus est</i>. 
+ 
+        </p><p>
+NOTE 1.      This fundamental rule is based upon Scripture itself. If any 
+particular word should allow of various meanings with the same right, we would be prevented from establishing the real and true sense of the word. This would be, not the right use, but a misuse of language. The very origin and purpose of Scripture, however, forbid any such possibility. <scripRef passage="2Tim.3.15-2Tim.3.17">2 Tim. 3, 15-17</scripRef>; <scripRef passage="Ps.19.8-Ps.19.9">Ps. 19, 8. 9</scripRef>. (Luther, XVIII, 1307 f.; IV, 1304-1307; XX, 850.) 
+        </p><p>
+ NOTE 2.      This principle holds good also in such cases where the one true 
+sense is expressed less clearly, where the expounder may not be able to give the intended sense with absolute certainty, and where also orthodox exegetes may voice various opinions (<i>cruces interpretum</i>); for example, <scripRef passage="Gal.3.20">Gal. 3, 20</scripRef>; <scripRef passage="1Cor.15.29">1 Cor. 15, 29</scripRef>; <scripRef passage="Eph.4.9">Eph. 4, 9</scripRef>. Cf. <i>Theological Quarterly</i>, VI, 110: “Variant Interpretations.” 
+        </p><p>
+ NOTE 3.      No disagreement with this principle is implied in passages in 
+which a certain words occurs only once, but which is to be referred to two or three words, in consequence of which a different meaning results from each relation. Cf. <scripRef passage="Joel.2.13">Joel 2, 13</scripRef>: “rend.” 
+        </p><p>
+ NOTE 4.      This principle does not exclude the fact that one and the same 
+passage may be differently <i>applied</i>. This implies not a double sense of the words, but it permits the <i>one </i>sense to be applied to different persons, circumstances, and conditions. <scripRef passage="Gal.6.7">Gal. 6, 7</scripRef>; <scripRef passage="1Cor.2.9">1 Cor. 2, 9</scripRef>; <scripRef passage="1Cor.1.8">1, 8</scripRef>. 
+<pb n="14"/> 
+
+<a name="15"></a>
+        </p><p>
+NOTE 5.      The so-called <i>sensus mysticus</i> or <i>allegoricus</i> of a passage is also 
+to be considered as such an <i>application</i>. This allegorical sense is not a second sense of the words, but a second meaning of the contents of the words. <scripRef passage="Gal.4.21-Gal.4.31">Gal. 4, 21-31</scripRef> (ἀλληγορέω, allegory, v. 24: <i>aliud verbis, aliud sensu ostendo</i>, Quintilian). Scripture alone can indicate where an allegory is to be accepted. (Origen and the allegorists of the ancient and medieval Church; fourfold sense of Scripture: 
+        </p><p>
+ 
+             <i>Litera gesta docet; quid credas allegoria;              Moralis, quid agas; quo tendas, anagogia</i>.)  
+(Cf. Luther, IV, 1304-1307; I, 610-627. 950; XXII, 1343 f.; III, 152 f. 1389-1391; XVIII, 1303; IX, 565-569; VIII, 1540-1545.)  
+</p>
+<h3 style="text-align:center">§ 23.</h3>
+<p> 
+Unless there are cogent reasons to the contrary, the exegete must take it for 
+granted that the author has used his words according to their real meaning, and that the wishes to have them so understood. 
+        </p><p>
+ NOTE 1.      The literal meaning (<i>sensus literae</i>) of a word should therefore in 
+all cases be accepted as the intended sense (<i>sensus literalis</i>), unless sufficient reasons prompt us to accept a trope. (Luther, XVIII, 1820-1823; XX, 249. 910; III, 21; XIX, 1312-1315; XXII, 1345.) 
+        </p><p>
+ NOTE 2.      However, if there are valid exegetical reasons for departing from 
+the literal meaning of words, the exegete should not hesitate to do so, instead of clinging to the <i>sensus literae</i>. <scripRef passage="1Cor.3.13-1Cor.3.15">1 Cor. 3, 13-15</scripRef>; <scripRef passage="Matt.19.12">Matt. 19, 12</scripRef>; <scripRef passage="Matt.16.6 Matt.16.12">16, 6. 12. </scripRef>
+</p> 
+<h3 style="text-align:center">§ 24.</h3>
+<p> 
+In establishing the <i>sensus literalis</i>, it may be necessary to abandon the 
+<i>sensus literae</i> because of the <i>usus loquendi generalis</i> (§ 16), or the <i>usus specialis</i> (§§ 17, 18), or on account of the context (§§ 25-27), or on the presumption that the author surely would not have contradicted himself (§ 28), or, finally, because of an “article of faith” (§ 36). (Cf. Luther, § 23, NOTE 1.) 
+        </p><p>
+ NOTE.        Sometimes a tropical meaning is connected even with the <i>usus </i>
+<i>communis</i> of a word; cf. παράπτωμα, <scripRef passage="Gal.6.1">Gal. 6, 1</scripRef>. But this is especially true of the <i>usus specialis</i>; cf. οἰκοδομή, <scripRef passage="1Cor.14.5">1 Cor. 14, 5</scripRef>; ἀκαθαρσία, <scripRef passage="1Thess.4.7">1 Thess. 4, 7</scripRef>.  
+</p>
+<h3 style="text-align:center">§ 25.</h3>
+<p> 
+We may speak of a close or more distant context, as well as of a context 
+preceding or following a particular passage of Scripture. 
+<pb n="15"/> 
+
+<a name="16"></a> 
+        </p><p>
+NOTE 1.      The close, or direct, context of a word consists of those parts of 
+speech which have syntactical connection with the word in question. The more distant, or indirect, context consists of those parts of speech which show a logical connection only with the part comprising the direct, or immediate, context. By its very nature the immediate context, as a general rule, takes precedence of the indirect relation, and the same is true regarding the preceding and the following context. 
+        </p><p>
+ NOTE 2.      The divisions of chapters and verses commonly used in Bible 
+editions, also the punctuation usually employed, cannot act as decisive factors in the judging of any context; indeed, in a number of cases they are positively wrong. <scripRef passage="Isa.52.13-Isa.52.15">Is. 52, 13-15</scripRef> (belongs to chapter 53); <scripRef passage="1Cor.14.33">1 Cor. 14, 33b</scripRef> (belongs to <scripRef passage="1Cor.14.34">verse 34</scripRef>); <scripRef passage="Luke.23.43">Luke 23, 43</scripRef> (a comma should be placed after σοι instead of after σήμερον).   
+</p>
+<h3 style="text-align:center">§ 26.</h3>
+ <p>
+Every exposition of a word or of an entire passage must agree with the 
+context. (Luther, VIII, 380 f.) 
+  </p>
+<h3 style="text-align:center">§ 27.</h3>
+ <p>
+In considering the context, it is necessary to give careful attention to the 
+rules of grammar, that is to say, to the manner in which the words are connected with, or related to, each other. No interpretation is to be accepted which does not agree with the established rules of grammar. 
+ 
+        </p><p>
+NOTE 1.      Wherever various relations and connections of words are 
+possible, both from a grammatical and a logical viewpoint, the nearer reference should, as a general rule, be given the preference rather than the more distant reference, because the closer connection of the words naturally corresponds with the closer connection of the author’s thoughts. For example, note the various ways in which πᾶσιν ἀνθρώποις can be construed in <scripRef passage="Titus.2.11">Titus 2, 11</scripRef>. 
+        </p><p>
+ NOTE 2.      A study of the particles is of special importance in determining 
+the relation certain parts of a sentence bear to each other. 
+        </p><p>
+ NOTE 3.      The context often shows which parts of his discourse the author 
+wishes to have emphasized. Means for such emphasis are: deviation from the usual and common sequence of words, <scripRef passage="John.3.16">John 3, 16</scripRef> (οὕτως); repetition of the same or of similar terms or expressions, <scripRef passage="Gal.1.8-Gal.1.9">Gal. 1, 8. 9</scripRef>; insertion of pronouns even in such passages where the discourse would be intelligible without such insertion, <scripRef passage="Deut.18.19">Deut. 18, 19</scripRef>; <scripRef passage="John.1.50">John 1, 50</scripRef>; redundancy of words expressing the same thought, <scripRef passage="1Pet.1.4">1 Pet. 1, 4</scripRef>. 
+<pb n="16"/> 
+
+<a name="17"></a> 
+</p>
+<h3 style="text-align:center">§ 28.</h3>
+ <p>
+The complete agreement of Scripture with itself must be accepted <i>a priori</i> 
+as a basis in its interpretation. This claim must under no circumstances be surrendered, because the divine origin of the Scriptures makes impossible any inconsistency of thought or speech, any contradiction, or even the smallest error. <scripRef passage="2Tim.3.16">2 Tim. 3, 16</scripRef>; <scripRef passage="2Pet.1.21">2 Pet. 1, 21</scripRef>; <scripRef passage="1Cor.2.13">1 Cor. 2, 13</scripRef>; <scripRef passage="Ps.119.160">Ps. 119, 160</scripRef>; <scripRef passage="John.10.35">John 10, 35</scripRef>. Another point that must not be lost sight of in this connection is the fact that the Scriptures would not be suited to be the source and rule of all doctrine if we could not <i>a priori</i> assume their inerrancy and perfect harmony. <scripRef passage="2Tim.3.15-17">2 Tim. 3, 15-17</scripRef>; <scripRef passage="Ps.19.8-Ps.19.10">Ps. 19, 8-10</scripRef>. (Luther, XV, 1481; XIX, 1073; XX, 798; IX, 356; VI, 177.) 
+ 
+        </p><p>
+NOTE.        For this reason it is absolutely wrong to state that a real 
+contradiction<note>Aristotle, <i>Metaphys.</i>, 4, 3: Τὸ αὐτὸ α{μα ὑπάρχειν τε καὶ μὴ ὑπάρχειν ?ἀδύνατον τῷ αὐτῷ καὶ κατὰ τὸ αὐτό. </note> does, or even may, occur in the Holy Scriptures. However, there may be some so-called seeming contradictions (ἐναντιοφαινόμενα) which occasionally baffle the exegete, who, perhaps, for the time being, cannot, without further study, solve the difficulty; or they may even be of such a nature that he will never understand them, not until he enters eternal life, <scripRef passage="1Cor.13.9-1Cor.13.10">1 Cor. 13, 9. 10</scripRef>. (Luther, XVI, 2185; VI, 873; II, 1978.) In order to solve such seeming contradictions, it is necessary, first of all, closely to consider the original text, the context, and parallel passages. Cf. <scripRef passage="1Cor.10.8">1 Cor. 10, 8</scripRef> and <scripRef passage="Num.25.9">Num. 25, 9</scripRef> (<scripRef passage="Num.25.4">v. 4</scripRef>); <scripRef passage="Matt.27.9">Matt. 27, 9</scripRef> and <scripRef passage="Zech.11.12-Zech.11.13">Zech. 11, 12. 13</scripRef> (<scripRef passage="Jer.32.6-Jer.32.15">Jer. 32, 6-15</scripRef>); note also § 10, NOTE 3; <scripRef passage="1John.1.8">1 John 1, 8</scripRef> and <scripRef passage="1John.3.9">3, 9</scripRef>; <scripRef passage="Gen.47.31">Gen. 47, 31</scripRef> and <scripRef passage="Heb.11.21">Heb. 11, 21</scripRef>; <scripRef passage="Acts.9.7">Acts 9, 7</scripRef> and <scripRef passage="Acts.22.9">22, 9</scripRef> and <scripRef passage="Acts.26.14">26, 14</scripRef>; <scripRef passage="Luke.24.4">Luke 24, 4</scripRef> and <scripRef passage="John.20.12">John 20, 12</scripRef>; <scripRef passage="Mark.16.5">Mark 16, 5</scripRef>; <scripRef passage="Matt.28.2 Matt.28.5">Matt. 28, 2. 5</scripRef>. (<i>Lehre und Wehre</i>, 39, 33: “Angebliche Widersprueche in der Schrift.” Nineteenth Report of the Synodical Conference, 1902, p. 5.) 
+</p>  
+<h3 style="text-align:center">§ 29.</h3>
+ <p>
+The inerrancy of the Holy Scriptures carries with it absolute assurance of 
+the fact that all passages from both the Old and the New Testament which deal with the same matter, and to the extent in which they treat of the same matter, must be considered as being in full agreement with one another — <i>analogia</i> (the correct relation, agreement) <i>Scripturae parallelismus realis</i>. Any exposition of a passage, therefore, which does not agree with all its parallels in untenable. 
+ 
+        </p><p>
+NOTE 1.      A distinction is to be made between <i>parallelismus verbalis</i> and 
+<i>realis</i>. A verbal parallelism is said to exist between two or more passages if the identical 
+        
+<pb n="17"/> 
+
+<a name="18"></a>expressions occur either in the same or in a different sense. <scripRef passage="Rev.1.18">Rev. 1, 18</scripRef> and <scripRef passage="Rev.5.13">5, 13</scripRef>; <scripRef passage="Exod.15.18">Ex. 15, 18</scripRef> and <scripRef passage="Exod.21.6">21, 6</scripRef>. A real parallelism is said to exist if two or more passages of Scripture treat of the same matter either in identical or in different terms and words. <scripRef passage="Eph.1.7">Eph. 1, 7</scripRef> and <scripRef passage="Col.1.14">Col. 1, 14</scripRef>; <scripRef passage="Luke.21.33">Luke 21, 33</scripRef> and <scripRef passage="1Pet.1.25">1 Pet. 1, 25</scripRef>. 
+        </p><p>
+ NOTE 2.      This <i>analogia Scripturae</i> is founded upon the fact, previously 
+stated, that the Holy Ghost, who is the Author of the whole Bible, can neither err nor contradict Himself. For the same reason also this rule holds true, that one can show proof, or argue, from a real parallelism. <i>Parallelismus realis est argumentativus</i>. Compare <scripRef passage="Gen.32.24">Gen. 32, 24</scripRef> with <scripRef passage="Hos.12.4">Hos. 12, 4</scripRef>; <scripRef passage="Exod.3.2">Ex. 3, 2</scripRef> with <scripRef passage="Matt.22.31">Matt. 22, 31</scripRef>; <scripRef passage="Isa.6.1">Is. 6, 1</scripRef> with <scripRef passage="John.12.37 John.12.41">John 12, 37. 41</scripRef>. It should, however, be noted that the cross-references to parallel passages as we find them in our Bible editions are not always reliable. 
+</p>  
+<h3 style="text-align:center">§ 30.</h3>
+ <p>
+This <i>analogia Scripturae</i>, however, does not imply that the Scriptures 
+speak in the same plain and complete way of a certain matter in all passages treating of the matter. In view of this fact the general rule results that we must consider the less clear or plain passages in the light of the clearer passages, which method of procedure must never be reversed. <i>Scriptura Scripturam interpretatur.</i> (<i>Apology</i>, p. 396, § 35. Luther, V, 334-338; XX, 327. 856; III, 1386; XI, 2335; XVIII, 1293.) All doctrines of faith and all rules of life are revealed in clear terms. (<i>Formula of Concord</i>, p. 988, § 50. Luther, XVIII, 1742.) 
+ 
+        </p><p>
+NOTE 1.      In accordance with this general rule we must expound the Old 
+Testament in the light of the New Testament, the New Testament being the clearer portion of Holy Writ. 
+             <i>Novum Testamentum in Vetere latet,              Vetus Testamentum in Novo patet.</i>                                  (Luther, III, 1882. 1884.)  
+        </p><p>
+NOTE 2.      In like manner figurative passages or metaphorical expressions touching upon a certain matter must be expounded in the light of such passages as speak of the same matter plainly and in proper terms. Compare Rev. 20 with Matt. 24; Mark 13; <scripRef passage="Luke.17.21">Luke 17, 21</scripRef>; 1 Cor. 15; 1 Thess. 4; 2 Thess. 2.   
+</p>
+<h3 style="text-align:center">§ 31.</h3>
+ <p>
+Every doctrine of Holy Scripture is set forth at some place or other very 
+clearly, in proper terms, as the main theme of the discourse (<i>sedes doctrinae</i>, <i>loci classici</i>, <i>dicta probantia</i>). In all such cases the principles laid down in § 30 apply. <pb n="18"/> <a name="19"></a>All passages dealing with a certain doctrine are to be understood and expounded according to the <i>sedes doctrinae</i>. Compare <scripRef passage="Matt.20.1-Matt.20.16">Matt. 20, 1-16</scripRef>; <scripRef passage="Matt.22.1-Matt.22.14">22, 1-14</scripRef>, and <scripRef passage="Eph.1.3-Eph.1.6">Eph. 1, 3-6</scripRef>; <scripRef passage="Rom.8.28-Rom.8.30">Rom. 8, 28-30</scripRef>; <scripRef passage="Acts.13.48">Acts 13, 48</scripRef>; <scripRef passage="2Thess.2.13-2Thess.2.14">2 Thess. 2, 13. 14</scripRef>. (<i>Formula of Concord</i>, pp. 986-990. Luther, XX, 23.) 
+ </p>
+<h3 style="text-align:center">§ 32.</h3>
+ <p>
+Special care should be exercised by the exegete lest he make improper use 
+of a verbal parallelism, or regard a passage as a true parallelism where this is not the case. 
+ 
+        </p><p>
+NOTE 1.      An improper use of verbal parallelism is made when the Bible 
+student accepts a certain word in one passage in the same sense which it has in some other passage. Compare <scripRef passage="Isa.44.3">Is. 44, 3</scripRef> with <scripRef passage="John.3.5">John 3, 5</scripRef>, <scripRef passage="Gal.3.16">Gal. 3, 16</scripRef> and <scripRef passage="Gal.3.29">v. 29</scripRef>. The context must always be carefully noted whenever parallel passages are to be considered. (Luther, XX, 281. 783; XIX, 1317.) 
+        </p><p>
+ NOTE 2.      Simply because of the recurrence of identical or similar sentences 
+two passages cannot with certainty be termed a <i>parallelismus realis</i>. Cf. <scripRef passage="Hos.10.8">Hos. 10, 8</scripRef>; <scripRef passage="Luke.23.30">Luke 23, 30</scripRef>; <scripRef passage="Rev.6.16">Rev. 6, 16</scripRef>. — <scripRef passage="Matt.10.24">Matt. 10, 24</scripRef>; <scripRef passage="Luke.6.40">Luke 6, 40</scripRef>; <scripRef passage="John.13.16">John 13, 16</scripRef>. — Rom. 3 and 4; Gal. 2 and 3 and <scripRef passage="Jas.2.14-Jas.2.26">Jas. 2, 14-26</scripRef>. (See <i>Apology</i>, pp. 188-192; <i>Formula of Concord</i>, p. 930. — <scripRef passage="Matt.5.32">Matt. 5, 32</scripRef>; <scripRef passage="Matt.19.9">19, 9</scripRef>; <scripRef passage="Mark.10.11-Mark.10.12">Mark 10, 11. 12</scripRef>; <scripRef passage="Luke.16.18">Luke 16, 18</scripRef> and <scripRef passage="1Cor.7.10-1Cor.7.15">1 Cor. 7, 10-15</scripRef>. Luther, VIII, 1056-1058.)  
+        </p><p>
+NOTE 3.      It is especially important that we distinguish between real and 
+seeming parallel passages in the exposition of shorter historical accounts, and in harmonizing them with passages that are, or are not, parallel. Cf. <scripRef passage="Matt.21.12-Matt.21.13">Matt. 21, 12. 13</scripRef>; <scripRef passage="Mark.11.11 Mark.11.15-Mark.11.17">Mark 11, 11. 15-17</scripRef>; <scripRef passage="Luke.19.45-Luke.19.46">Luke 19, 45. 46</scripRef> and <scripRef passage="John.2.14-John.2.16">John 2, 14-16</scripRef>. — Matt. 5-7 and <scripRef passage="Luke.6.20-Luke.6.49">Luke 6, 20-49</scripRef>. (The use of good harmonies of the gospels.) 
+        </p><p>
+ NOTE 4.      A <i>parallelismus realis</i> can be safely established only when 
+Scripture itself testifies to that effect. For this reason it cannot be fully ascertained in some instances whether we have a real parallelism or not. Cf. <scripRef passage="Matt.26.6-Matt.26.13">Matt. 26, 6-13</scripRef>; <scripRef passage="Mark.14.3-Mark.14.9">Mark 14, 3-9</scripRef> and <scripRef passage="John.12.1-John.12.8">John 12, 1-8</scripRef>, or even <scripRef passage="Luke.7.36-Luke.7.50">Luke 7, 36-50</scripRef>.   
+</p>
+<h3 style="text-align:center">§ 33.</h3>
+ <p>
+A <i>parallelismus realis </i>indubitably exists in Holy Writ 1) between a parable 
+and its explanation; 2) between a historical account and a reference made to it; 3) between a prophecy and an account of its fulfilment; 4) between a quotation and the passage quoted. 
+ 
+<pb n="19"/> 
+
+<a name="20"></a>
+        </p><p>
+NOTE.        As examples of the first class note the following: <scripRef passage="Matt.13.24-Matt.13.30">Matt. 13, 24-30</scripRef> 
+and vv. 36-43; <scripRef passage="Luke.8.4-Luke.8.8">Luke 8, 4-8</scripRef> and vv. 9-15; as examples of the second class: <scripRef passage="1Sam.21.6">1 Sam. 21, 6</scripRef> and <scripRef passage="Matt.12.1-Matt.12.8">Matt. 12, 1-8</scripRef>; <scripRef passage="Gen.15.6">Gen. 15, 6</scripRef>; <scripRef passage="Gen.17.10">17, 10</scripRef>, and <scripRef passage="Rom.4.9-Rom.4.12">Rom. 4, 9-12</scripRef>; <scripRef passage="Exod.3.6">Ex. 3, 6</scripRef> and <scripRef passage="Luke.20.37">Luke 20, 37</scripRef>. 38.   
+</p>
+<h3 style="text-align:center">§ 34.</h3>
+ <p>
+There is a close connection between the Old Testament prophecies and their 
+fulfilment in the New Testament. This relation has been fixed by God Himself, and therefore no one has a right to change it or to ignore it. (Luther, XIII, 1760. 1861.) The same relation exists also between the prophecies and the inspired account of their fulfilment. For this reason the Christian exegete must always keep in mind that the divine record of the fulfilment of the prophecies plainly shows how God’s foreordained plan has been carried out, and that the account of such fulfilment clearly points the way in which he must understand and expound the prophecies. Compare <scripRef passage="Hos.11.1">Hos. 11, 1</scripRef> with <scripRef passage="Matt.2.15">Matt. 2, 15</scripRef>; <scripRef passage="Jer.31.15">Jer. 31, 15</scripRef> with <scripRef passage="Matt.2.17">Matt. 2, 17</scripRef> [sic also <scripRef passage="Matt.2.18">v. 18</scripRef>]; <scripRef passage="Isa.11.1">Is. 11, 1</scripRef> with <scripRef passage="Matt.2.23">Matt. 2, 23</scripRef> (<scripRef passage="John.1.46">John 1, 46</scripRef>); <scripRef passage="Num.21.8-Num.21.9">Num. 21, 8. 9</scripRef> with <scripRef passage="John.3.14-John.3.15">John 3, 14. 15</scripRef>; <scripRef passage="Gen.22.18">Gen. 22, 18</scripRef> with <scripRef passage="Gal.3.16">Gal. 3, 16</scripRef>; <scripRef passage="Ps.41.10">Ps. 41, 10</scripRef> [sic <scripRef passage="Ps.41.9">9?</scripRef>] with <scripRef passage="John.13.18">John 13, 18</scripRef>. (Luther: <i>Von den letzten Worten Davids</i>, III, 1880. <i>Lehre und Wehre</i>, 30, 42: “Weissagung und Erfuellung.”) — Besides, the following rules must be observed: — 
+        </p><p>
+ 1.    In the exposition of a prophetic verse or any passage of the Old 
+Testament it is imperative closely to search the New Testament for a passage which is expressly recorded as the fulfilment of this particular prophecy. If the exegete finds its fulfilment thus recorded, then he need investigate no further, but may rest assured that he has obtained the absolutely correct sense of the passage and even the meaning of each particular word. Compare <scripRef passage="Isa.7.14">Is. 7, 14</scripRef> with <scripRef passage="Matt.1.22-Matt.1.23">Matt. 1, 22. 23</scripRef> and, in connection with this, Luther, XIII, 668; XX, 1802; <scripRef passage="Mic.5.1">Micah 5, 1</scripRef> [sic <scripRef passage="Mic.5.2">5, 2</scripRef>] with <scripRef passage="Matt.2.5-Matt.2.6">Matt. 2, 5. 6</scripRef>. The usual parallel references given in the common editions of the Bible are very helpful aids in this work; however, independent investigation should always be made. 
+        </p><p>
+ 2)    In case no passage can be found in which a particular prophecy is 
+expressly recorded as having been fulfilled, an investigation should be made to find out whether in a particular person or a particular event all the essential parts of the prophecy are found to have been fulfilled. If this is the case, the exegete is justified in considering the two passages as being related to each other, especially if no other historical person or event shows all the details of the respective prophecy. Compare <scripRef passage="Dan.11.36-Dan.11.39">Dan. 11, 36-39</scripRef>; 12, 1 with <scripRef passage="2Thess.2.3-2Thess.2.4">2 Thess. 2, 3. 4</scripRef>; <scripRef passage="1Tim.4.1-3">1 Tim. 4, 1-3</scripRef>; <scripRef passage="Matt.24.15 Matt.24.21-Matt.24.22">Matt. 24, 15. 21. 22</scripRef> (<scripRef passage="Dan.7.25">Dan. 7, 25</scripRef>; <scripRef passage="Dan.9.27">9, 27</scripRef>; <scripRef passage="Dan.12.7 Dan.12.11">12, 7. 11</scripRef>; <scripRef passage="Rev.11.2-Rev.11.3">Rev. 11, 2. 3</scripRef>; <scripRef passage="Rev.12.6 Rev.12.14">12, 6. 14</scripRef>) and in 
+<pb n="20"/> 
+
+<a name="21"></a>connection with this also the <i>Apology</i>, p. 234, § 24; 319 §§ 19-21; 370, § 25; 398, §§ 44-47. 
+        </p><p>
+ 3)    A prophecy pointing directly to the New Testament is found where 
+reference is made in the Old Testament to the discontinuation of the Levitic form of worship and to the abolition of the Old Covenant (compare <scripRef passage="Jer.31.31-Jer.31.34">Jer. 31, 31-34</scripRef> with <scripRef passage="Heb.8.6-Heb.8.13">Heb. 8, 6-13</scripRef>); also where it says that many heathen will participate in the salvation of Israel; or where a glorious reconstruction of the kingdoms of Israel and Judah is announced. Compare <scripRef passage="Isa.11.10-Isa.11.12">Is. 11, 10-12</scripRef> with <scripRef passage="Rom.15.9 Rom.15.12">Rom. 15, 9. 12</scripRef>; <scripRef passage="Amos.9.11-Amos.9.12">Amos 9, 11. 12</scripRef> with <scripRef passage="Acts.15.14-Acts.15.17">Acts 15, 14-17</scripRef>. (Against Chiliasm.) (Luther, XIV, 47. 49.) 
+        </p><p>
+ 4)    The prophets of the Old Testament often speak of the blessedness of 
+Christ’s kingdom, both the Kingdom of Grace and the Kingdom of Glory, in terms that seem to refer to temporal blessedness and earthly glory; but such statements are to be considered and expounded as relating to spiritual blessedness. Note <scripRef passage="Isa.2.2-Isa.2.5">Is. 2, 2-5</scripRef>; 11, 6-9; 60, 17-20; <scripRef passage="Joel.3.18">Joel 3, 18</scripRef>; <scripRef passage="Amos.9.13-Amos.9.14">Amos 9, 13. 14</scripRef>; <scripRef passage="Mic.4.1-Mic.4.5">Micah 4, 1-5</scripRef> and also <scripRef passage="Luke.17.20">Luke 17, 20</scripRef>; <scripRef passage="John.18.36">John 18, 36</scripRef>. (Against Chiliasm.) 
+        </p><p>
+ 5)    Messianic prophecies occurring very abruptly in historical narratives 
+should not confuse the exegete and keep him from gaining the true intended sense. Note the verses preceding and following <scripRef passage="Isa.7.14">Is. 7, 14</scripRef>; <scripRef passage="Mic.2.12-Mic.2.13">Micah 2, 12. 13</scripRef>; see also Luther, XIV, 1025f. Another common error of exegetes with regard to Messianic prophecies must be avoided; he must insist that these prophecies may have only <i>one</i> meaning, not two or more. Direct Messianic interpretation over against the so-called typical interpretation. Compare the modern exposition of <scripRef passage="2Sam.7.12-2Sam.7.16">2 Sam. 7, 12-16</scripRef>; Ps. 22 (Luther, XII, 169-171.) 
+ </p>
+<h3 style="text-align:center">§ 35.</h3>
+ <p>
+Regarding quotations from the Old Testament in the New Testament, it 
+must not be overlooked that such quotations are by no means all reproduced <i>verbatim</i>, as is the case with <scripRef passage="Lev.18.5">Lev. 18, 5</scripRef> in <scripRef passage="Rom.10.5">Rom. 10, 5</scripRef>; <scripRef passage="Ps.32.1-Ps.32.2">Ps. 32, 1. 2</scripRef> in <scripRef passage="Rom.4.7-Rom.4.8">Rom. 4, 7. 8</scripRef>; on the contrary, they are often rendered very freely and with great variation. Such modification in form, however, does not stand as an argument against the doctrine of verbal inspiration, but rather confirms it. The only correct explanation is that the Holy Spirit, who is the Author of the entire Holy Scriptures, quotes from His own writings. 
+ 
+        </p><p>
+NOTE.        In some cases the Old Testament text has been amplified, as may be seen from a comparison of <scripRef passage="Luke.4.18">Luke 4, 18</scripRef> and <scripRef passage="Isa.61.1">Is. 61, 1</scripRef>. In other instances it has been <pb n="21"/> <a name="22"></a>condensed; compare <scripRef passage="Matt.4.15">Matt. 4, 15</scripRef> with <scripRef passage="Isa.9.1">Is. 9, 1</scripRef>. Sometimes the sentences are rearranged; compare <scripRef passage="Rom.9.25">Rom. 9, 25</scripRef> with <scripRef passage="Hos.1.10">Hos. 1, 10</scripRef>; <scripRef passage="Hos.2.23">2, 23</scripRef>. Or two passages are combined into one, but the name of only one of the two authors is mentioned; compare <scripRef passage="Matt.27.9 Matt.27.10">Matt. 27, 9. 10</scripRef> with <scripRef passage="Zech.11.12-Zech.11.13">Zech. 11, 12. 13</scripRef> and <scripRef passage="Jer.32.6-Jer.32.15">Jer. 32, 6-15</scripRef>; <scripRef passage="Mark.1.2-Mark.1.3">Mark 1, 2. 3</scripRef> with <scripRef passage="Mal.3.1">Mal. 3, 1</scripRef> and <scripRef passage="Isa.40.3">Is. 40, 3</scripRef>. Occasionally passages are quoted correctly <i>ad sensum</i>, though the words say the very opposite; compare <scripRef passage="Matt.2.6">Matt. 2, 6</scripRef> with <scripRef passage="Mic.5.2">Micah 5, 2</scripRef>. In many quotations simply the translation of the Septuagint is retained; compare <scripRef passage="Rom.4.7-Rom.4.8">Rom. 4, 7. 8</scripRef> with <scripRef passage="Ps.32.1-Ps.32.2">Ps. 32, 1. 2</scripRef>; <scripRef passage="Rom.10.5">Rom. 10, 5</scripRef> with <scripRef passage="Lev.18.5">Lev. 18, 5</scripRef>. This practise is followed even in such passages where the Septuagint has not rendered an exact translation, but where the intended sense was retained; compare <scripRef passage="Luke.3.6">Luke 3, 6</scripRef> with <scripRef passage="Isa.40.5">Is. 40, 5</scripRef> (<scripRef passage="Isa.52.10">52, 10</scripRef>); <scripRef passage="Heb.10.5">Heb. 10, 5</scripRef> with <scripRef passage="Ps.40.7">Ps. 40, 7</scripRef>. However, where the latter is not the case, the quotation is given in an exact translation from the Hebrew text; compare <scripRef passage="Matt.2.15">Matt. 2, 15</scripRef> with <scripRef passage="Hos.11.1">Hos. 11, 1</scripRef>; <scripRef passage="Rom.11.35">Rom. 11, 35</scripRef> with <scripRef passage="Job.41.2">Job 41, 2</scripRef>. Time and again, however, the Holy Ghost has not bound Himself to the wording of either the Septuagint or the original text, but has alluded in a free way to a passage of the Old Testament; compare <scripRef passage="Eph.5.14">Eph. 5, 14</scripRef> with <scripRef passage="Isa.60.1">Is. 60, 1</scripRef>; or He has simply given a free rendering of a Scriptural truth; compare <scripRef passage="John.7.38">John 7, 38</scripRef> with <scripRef passage="Isa.58.11">Is. 58, 11</scripRef>; <scripRef passage="Isa.44.3">44, 3</scripRef>; <scripRef passage="Isa.55.1">55, 1</scripRef>. Or He has used words of the Old Testament, but given them a new sense; compare <scripRef passage="Rom.10.6-Rom.10.8">Rom. 10, 6-8</scripRef> with <scripRef passage="Deut.30.11-Deut.30.14">Deut. 30, 11-14</scripRef> (Luther, III, 1613); <scripRef passage="1Cor.14.21">1 Cor. 14, 21</scripRef> with <scripRef passage="Isa.28.11-Isa.28.12">Is. 28, 11. 12</scripRef> (Luther, XI, 12; XIII, 2073). <i>Lehre und Wehre</i>, 32, 77: “<i>Die Form der alttestamentlichen Zitate im Neuen Testament</i>.” 
+ </p>
+<h3 style="text-align:center">§ 36.</h3>
+ <p>
+The divine inspiration of the entire Holy Bible, as a matter of course, 
+implies that all parts of the Scripture are in harmony with each other. An exposition, therefore, which does not agree with any doctrine clearly revealed in its <i>sedibus doctrinae</i> cannot be regarded as tenable. No exposition must contradict the so-called <i>analogia fidei</i>, that is, the “certain and clear passages of Scripture.” (<i>Apology</i>, p. 440, § 60.) 
+ 
+        </p><p>
+NOTE 1.      Our old theologians understood <scripRef passage="Rom.12.6">Rom. 12, 6</scripRef> to mean that all 
+prophecy must agree with the creed ( κατὰ τὴν ἀναλογίαν τῆς πίστεως ; ἀναλογία = a correct relation, agreement; πίστις = <i>fides, quae creditur</i>); but this is not to be understood as meaning that the theologian must first formulate a harmonizing whole or a system from the single doctrines of Scriptures which must not be violated by any exposition. (Cf. <i>Lehre und Wehre</i>, 49, 321: “<i>Gebrauch und Missbrauch der Analogie des Glaubens</i>”; 50, 405: “<i>Ueber die Analogie oder Regel des Glaubens</i>”; 52, 481: “<i>Schriftauslegung und Analogie des Glaubens</i>.” <i>Theological Quarterly</i>, XII, 193: “The Analogy of Faith and <scripRef passage="Rom.12.6">Rom. 12, 6</scripRef>.”) 
+        </p><p>
+ NOTE 2.      Wherever the <i>analogia fidei</i>, an “expressed article of faith,” calls 
+for it, the exegete must abandon the <i>sensus literae</i> in establishing the <i>sensus literalis</i>. <scripRef passage="Gen.6.6">Gen. 6, 6</scripRef>; <scripRef passage="Gen.11.5">11, 5</scripRef>; <scripRef passage="Ps.119.73">Ps. 119, 73</scripRef>; <scripRef passage="Isa.11.6-Isa.11.9">Is. 11, 6-9</scripRef>. (Luther, XX, 213 f.) 
+        </p><p>
+ NOTE 3.      The fundamental principle of insisting upon the “clear Scriptures” 
+in the <i>sedibus doctrinae</i> is a weapon by which we may expose the exegetical fallacies of 
+<pb n="22"/> 
+
+<a name="23"></a>false teachers; for example, of the Romanists with reference to <scripRef passage="Jas.2.14-Jas.2.26">Jas. 2, 14-26</scripRef>; of the Reformed with reference to <scripRef passage="John.6.51-John.6.63">John 6, 51-63</scripRef>; of the Chiliasts with reference to Rev. 20. 
+        </p><p>
+ NOTE 4.      The principle of insisting upon the <i>analogia fidei</i>, however, must 
+never be turned against itself. If in any passage of Holy Writ a doctrine is clearly and plainly set forth as in its <i>sedibus doctrinae</i>, we must not change the meaning of that passage nor the doctrine contained therein because our human reason cannot harmonize such doctrine with a doctrine revealed just as clearly and plainly in other passages of Scripture as in it <i>sedibus</i>. On the contrary, the student of Scripture should leave both doctrines just as they have been revealed in their separate <i>sedibus</i> and in humble, childlike faith accept both. <scripRef passage="1Cor.13.9">1 Cor. 13, 9</scripRef>. (<i>Formula of Concord</i>, p. 1080, § 53; Luther, XII, 1484; <i>Lehre und Wehre</i>, 26, 257: “<i>Was soll ein Christ tun, wenn er findet, dass zwei Lehren, die sich zu widersprechen scheinen, beiderseits klar und deutlich in der Schrift gelehrt werden?</i>” 51, 9: <i>“Die Verteidigung falscher Lehre zieht die Faelschung des Schriftprinzips nach sich.” </i>— Compare the following doctrines: that Christ has a truly human body, and that He is bodily present in the Sacrament everywhere; the unity of the divine essence and the three divine persons; the <i>gratia universalis</i> and the <i>electio particularis</i>; that man is saved through the grace of God alone, but that, on the other hand, if any man is lost, it is entirely his own fault. 
+</p>  
+<h3 style="text-align:center">§ 37.</h3>
+ <p>
+Also those truths must be considered as giving the true sense of a certain 
+Scripture-passage which are gained by proper conclusions made from such passage and, therefore, are actually contained in it. Compare <scripRef passage="Exod.3.6">Ex. 3, 6</scripRef> with <scripRef passage="Matt.22.29-Matt.22.32">Matt. 22, 29-32</scripRef>; <scripRef passage="Luke.20.37-Luke.20.38">Luke 20, 37. 38</scripRef>; — <scripRef passage="Ps.32.1-Ps.32.2">Ps. 32, 1. 2</scripRef> with <scripRef passage="Rom.4.6-Rom.4.8">Rom. 4, 6-8</scripRef>. 
+        </p><p>
+ NOTE 1.      Since such a conclusion must be drawn from the <i>sensus literalis</i> 
+of a certain passage in a logical and correct manner, this cannot be done until the <i>sensus literalis</i> itself has been firmly established. Many errors, however, have occurred because logically correct conclusions were drawn from an erroneous conception of a particular passage; or the reasoning itself was fallacious, though based upon a correctly understood Scripture-passage. Note, for example, the Reformed exposition of <scripRef passage="John.6.63">John 6, 63</scripRef>, the anti-Trinitarian exegesis of <scripRef passage="Deut.6.4">Deut. 6, 4</scripRef>, and the synergistic explanation of <scripRef passage="Mark.1.15">Mark 1, 15</scripRef>. (Luther, XVIII, 1819 f.) 
+        </p><p>
+ NOTE 2.      Deductions of general truths from Bible-passages such as are 
+made especially in sermons are also covered by this rule. 
+        </p><p>
+ NOTE 3.      Furthermore, this rule also covers the deduction of dogmatic, 
+catechetic, homiletic, and other theological principles from the words of Scripture; as, for example, <scripRef passage="Gal.1.8">Gal. 1, 8</scripRef>; <scripRef passage="Heb.5.12-Heb.5.14">Heb. 5, 12-14</scripRef>; <scripRef passage="Acts.20.20 Acts.20.27">Acts 20, 20. 27</scripRef>; also the compilation into larger doctrinal chapters of the single doctrinal statements contained in the various passages of Scripture, as, for example, Concerning God, Concerning the Person of Christ, Concerning the Sacraments. <pb n="23"/> <a name="24"></a>
+</p>
+<h3 style="text-align:center">§ 38.</h3>
+ <p>
+In view of all these facts the only authentic expositor of the Bible is the 
+Bible itself. Human reason, under the direction of the Holy Ghost, acts merely as the instrument through which the exposition takes place; it therefore is never to be regarded as the norm or judge according to which the sense of Scripture may be established. <scripRef passage="2Pet.1.20">2 Pet. 1, 20</scripRef>; <scripRef passage="1Cor.2.14">1 Cor. 2, 14</scripRef>; <scripRef passage="Matt.16.17">Matt. 16, 17</scripRef>; <scripRef passage="Eph.4.18">Eph. 4, 18</scripRef>. (Rationalism.) This applies also to what is termed enlightened and regenerated reason. <scripRef passage="2Cor.10.5">2 Cor. 10, 5</scripRef>. (Luther, III, 1386; XI, 2335 f.; XIII, 1899. 1909.) <i>Scriptura Sacra est sui ipsius legitimus interpres. </i>
+ </p>
+<h3 style="text-align:center">§ 39.</h3>
+ <p>
+The Church can in no wise act as judge with regard to the sense of 
+Scripture. Compare <i>Canones et Decreta Concilii Tridentini</i>, Sess. 4, Decr. 2 (Romanism.) (Luther, IX, 1361-1363; XVIII, 1294.) 
+ 
+        </p><p>
+NOTE.        Lutheran theologians are indeed required to see that no exposition 
+of any Bible passage contradicts any <i>doctrine</i> contained in the Lutheran Symbols, as the <i>norma normata</i> of all doctrine; but this request does not conflict with the above-mentioned rule. In observing this requirement, the symbols are neither set <i>above</i> nor even on a <i>par</i> with Scripture, but the cause and justifying ground for this requirement is contained in the principle that no interpretation is to be admitted that stands in opposition to the so-called <i>analogia fidei</i>. (§ 37.) Just as certain as the doctrine of the Lutheran Confessions rests in all its parts on the Holy Scriptures as the <i>norma normans</i>, being taken directly from Scripture, just so sure will any deviation from this doctrine in the exposition stand in opposition to the aforementioned principle. (<i>Formula of Concord</i>, pp. 852. 853, §§ 9. 10.) 
+</p>  
+<h3 style="text-align:center">§ 40.</h3>
+ <p>
+The expositor will be able to ascertain the true sense of the Scriptures in 
+proportion as he is able correctly, clearly, and fully to grasp the thoughts and ideas contained in the Word. This necessitates that he not only occupy himself with determining the <i>meaning</i> of the words, but that he also grasp the full <i>content</i> of each word and transmit the result of his studies to those who are entrusted to his instruction. For this purpose he will find the study of the so-called preparatory and supplementary branches of exegetical theology very helpful, such as Bible History, Biblical Archeology, Biblical Geography, Biblical Natural History, Biblical Psychology, etc. <pb n="24"/> <a name="25"></a> 
+</p>
+<h3 style="text-align:center">§ 41.</h3>
+ <p>
+As previously stated, the exegete must closely observe the original 
+languages of the Bible and the grammatical rules of such languages. But he must also pay attention to a number of historical matters in order to be able to understand books that are in themselves historical products or contain more or less historical facts. The exposition must be grammatico-historical. 
+        </p><p>
+ NOTE 1.      Distinguish between the historical <i>circumstances</i> under which a 
+book was written and its historical <i>contents</i>. As to the historical <i>circumstances</i>, the following points are to be considered: the person whom the Holy Ghost inspired to write the book; the person, or persons, to whom the message of the book is addressed or for whom it was meant in particular; the place, the time, the cause, and the purpose of the book. (Biblical Introduction.) With regard to the historical <i>contents</i>, we must consider the persons written about, the things touched upon, and the places, times, and incidents making the subject of the discourse. 
+        </p><p>
+ NOTE 2.      The persons whom God inspired to write the Holy Scriptures are 
+rightly called the instruments of the Holy Spirit; for they did not speak in the words which man’s wisdom teacheth, but the Holy Spirit spoke through them. <scripRef passage="2Pet.1.21">2 Pet. 1, 21</scripRef>; <scripRef passage="1Cor.2.13">1 Cor. 2, 13</scripRef>; <scripRef passage="Matt.10.20">Matt. 10, 20</scripRef>. This does not, however, imply that the holy writers, while engaged as instruments of the Spirit of God, were entirely divested of their individuality, or of peculiarities induced by time, place, nationality, intellectual endowments, station, education, surroundings, and moods. On the contrary, the Holy Spirit purposely employed various and variously disposed men as instruments, in order that the various books of the Bible might each bear the stamp of individuality, according to the peculiarities of the men employed. <scripRef passage="Heb.1.1">Heb. 1, 1</scripRef>; <scripRef passage="1Cor.12.4">1 Cor. 12, 4</scripRef>. (<i>Lehre und Wehre</i>, 32, 284: “<i>Was sagt die Schrift von sich selbst?</i>”) Furthermore, experience shows that the variety met with in the different writings is an aid in bringing home the truths and effects of the Word of God to different readers and hearers of it according to their individual peculiarities. (St. Paul-St. John; Isaiah-Amos; Job; Epistle to the Hebrews; Luther on Ps. 118 and the Epistle to the Galatians.) 
+        </p><p>
+ NOTE 3.      While expounding a text, the exegete should constantly keep in 
+mind the mental attitude, or mood, of the writer, because the choice of expressions, the structure of the sentences, and, in general, the whole character of the discourse depends largely on such frame of mind, or mood. The mental attitude of the writer may be gathered either from the passage itself or from some parallel reference; at times one may be able to perceive it in the general bearing and acts of the persons described. <scripRef passage="Jer.9.1">Jer. 9, 1</scripRef>; <scripRef passage="2Cor.10.13">2 Cor. 10, 13</scripRef>; Galatians and Philippians. Compare <scripRef passage="Luke.19.45-Luke.19.46">Luke 19, 45. 46</scripRef> with <scripRef passage="Matt.21.12-Matt.21.13">Matt. 21, 12. 13</scripRef>. 
+ 
+<scripRef passage="Acts.14.14-Acts.14.17">Acts 14, 14-17</scripRef>. <scripRef passage="Luke.18.13">Luke 18, 13</scripRef>. 
+        </p><p>
+ NOTE 4.      The expositor must also note whether the author himself is 
+speaking, or whether he quotes the words of another person. If the latter happens to be <pb n="25"/> <a name="26"></a>the case, he must be careful to note just who that other person is, how the author is disposed toward the words spoken by that other person, as well as where the quotation begins and where it ends. For example, compare <scripRef passage="Gen.16.10 Gen.16.13">Gen. 16, 10. 13</scripRef>; <scripRef passage="Isa.8.17-Isa.8.18">Is. 8, 17. 18</scripRef> with <scripRef passage="Heb.2.13">Heb. 2, 13</scripRef>; Ps. 2. As a rule, the author of a book is to be considered as speaking unless there are cogent reasons for regarding the words as those of another speaker; and furthermore, any person who is introduced as speaking must be considered as continuing the discourse as long as there is no plain indication that his speech is ended, and that the writer himself is speaking again. <scripRef passage="Heb.1.2-Heb.1.4">Heb. 1, 2-4</scripRef>. 5-11. 12-17; <scripRef passage="John.3.10-John.3.21">John 3, 10-21</scripRef> (not only 10-15). — We should also never lose sight of the fact that even where the words of wicked people are cited in the Scriptures, the historical account is correct, even if what was said is false in itself or said under false pretenses. <scripRef passage="Ps.14.1">Ps. 14, 1</scripRef>; <scripRef passage="John.8.48">John 8, 48</scripRef>; <scripRef passage="Mark.1.24">Mark 1, 24</scripRef>; <scripRef passage="John.11.49-John.11.52">John 11, 49-52</scripRef>. It should also be noted that in the same discourse judgment is sometimes passed upon such speech. <scripRef passage="Isa.28.15">Is. 28, 15</scripRef>; <scripRef passage="Jer.18.12">Jer. 18, 12</scripRef>. 
+        </p><p>
+ NOTE 5.      Also the frame of mind of the speaker must be considered as 
+continuing and effective so long as the text does not indicate that another mood is to be noted. Compare <scripRef passage="Phil.3.18">Phil. 3, 18</scripRef> with <scripRef passage="Phil.4.1">4, 1</scripRef>; <scripRef passage="Matt.16.17-Matt.16.19">Matt. 16, 17-19</scripRef> with <scripRef passage="Matt.16.23">v. 23</scripRef>; Ps. 73. 
+        </p><p>
+ NOTE 6.      It is also important carefully to consider the persons to whom the 
+writing is addressed, since contents and manner of expression are influenced by the character of the persons spoken to. Comp. <scripRef passage="Acts.17.22-Acts.17.31">Acts 17, 22-31</scripRef> and <scripRef passage="Acts.13.16-Acts.13.41">13, 16-41</scripRef>; <scripRef passage="Acts.22.1-Acts.22.21">22, 1-21</scripRef>. Here, too, the rule obtains that we must regard the same persons as being spoken to until sufficient reasons make it quite evident that the discourse is directed to some one else. Comp. <scripRef passage="Rom.1.18-Rom.1.32">Rom. 1, 18-32</scripRef> and 2, 1-29. 
+        </p><p>
+ NOTE 7.      A proper consideration of the period of history to which a 
+discourse belongs, or in which a book was written, is of importance to the exegete; for this often explains the peculiar style of writing, certain expressions become clearer, the richness of the contents becomes more apparent, and niceties are brought into the foreground, all of which might otherwise be incorrectly understood or entirely overlooked. Note <scripRef passage="Rom.13.1-Rom.13.7">Rom. 13, 1-7</scripRef>, the Gospel of St. John, the Second Epistle to Timothy, the books of Ezekiel and of Haggai. For this reason the expositor will find a knowledge of the origin of the Biblical books to be of great practical value to him, and in addition he may gain a decided advantage, through close study, of the political, social, and religious conditions of the time in question. (Luther, VI, 4. 8-11.) 
+        </p><p>
+ NOTE 8.      When interpreting Scripture, it is also of some import to know 
+where the writings were composed, since the place where a book was written sometimes has bearing on its contents and the style of writing. Compare the books of Esther and Daniel, the epistles to the Romans and to the Ephesians. 
+        </p><p>
+ NOTE 9.      To know the occasion and cause for the writing of a book is 
+important for the exegete because he then will be able to understand the special objects in view at the time of writing and better to grasp the entire scope of the author, as well as his various arguments and expressions. Furthermore, such a knowledge will be of great service in the application of such Scripture-passages and the use of their arguments <pb n="26"/> <a name="27"></a>under similar circumstances and for similar purposes. Note Galatians, Thessalonians, the Gospel of St. John, and the First Epistle of St. John. 
+  </p>
+<h3 style="text-align:center">§ 42.</h3>
+ <p>
+A systematic and consistent observance of a sound grammatico-historico-
+theological method forbids an arbitrary and presumptive procedure in interpreting a Biblical book or a Scripture-passage. 
+        </p><p>
+  NOTE.        In accordance with what has been previously laid down, the 
+exegete who follows out sound methods will always take into consideration the meaning of a word, the <i>usus loquendi</i>, the context, the parallelisms, the so-called <i>analogia fidei</i>, and historical circumstances. 
+</p>  
+<h3 style="text-align:center">§ 43.</h3>
+ <p>
+The correctness of any exposition may be proved either by showing that the 
+method of procedure was correct in which a certain sense was evolved, or by demonstrating that all other possible ways of explaining the passage are wrong. A false exposition of a text may be refuted either by pointing out the wrong steps taken in reaching the conclusion, or by showing that another exposition of the text is the only correct one. 
+ </p>
+<h3 style="text-align:center">§ 44.</h3>
+ <p>
+In order correctly to understand the contents of the Holy Scriptures, the 
+exegete must be able to understand occurrences and conditions of the inner spiritual life of a regenerated person. The regenerated man differs from the natural man in his view of everything spiritual, <scripRef passage="1Cor.2.14-1Cor.2.15">1 Cor. 2, 14. 15</scripRef>, and therefore only such a person as has already felt the power of God’s Word in regeneration can, in the real and full sense of the word, be a theological exegete. (Cf. § 2, Note 3; § 4, Note 2.) 
+<pb n="27"/> 
+        </p>
+        
