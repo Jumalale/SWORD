@@ -1,0 +1,16 @@
+#!/bin/sh
+#
+# copy/paste 2 columns for parse to a separate
+# sheet and export as morphology.csv.
+#
+grep -v ^, morphology.csv |
+tail +2 |
+sed -e 's/,/\t/' |
+sort -u |
+while read idx meaning ; do
+    echo '$$$'"$idx"
+    echo $meaning
+done > morphology.imp
+mkdir -p ~/.sword/modules/lexdict/rawld4/bereanmorph
+imp2ld morphology.imp -4 -o ~/.sword/modules/lexdict/rawld4/bereanmorph/bereanmorph
+chmod +r ~/.sword/modules/lexdict/rawld4/bereanmorph/*

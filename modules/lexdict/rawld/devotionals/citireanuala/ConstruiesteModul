@@ -1,0 +1,36 @@
+#!/bin/bash
+case "$1" in
+    [0-9][0-9].[0-9][0-9]) ;;
+    *) echo Mod de folosire: ConstruiesteModul DATĂ '(sub forma LL.ZZ)' && exit 1 ;;
+esac
+#
+export _POSIX2_VERSION=199209
+#
+d="$1"
+shift
+daynum="`grep ^$d citireanuala.DATE | cut -f2 -d' '`"
+if [ -z "$daynum" ] ; then
+    echo Data trebuie să fie sub forma LL.ZZ && exit 1
+fi
+#
+( set -- `tail +$daynum citireanuala.DATE | cut -f1 -d' '`
+  head -$[366-$daynum] citireanuala.CONTINUT |
+  while read content ; do
+      echo '$$$'"$1"
+      echo "$content"
+      shift
+  done
+  #
+  set -- `head -$[$daynum-1] citireanuala.DATE | cut -f1 -d' '`
+  tail -$[$daynum-1] citireanuala.CONTINUT |
+  while read content ; do
+      echo '$$$'"$1"
+      echo "$content"
+      shift
+  done
+  echo '$$$02.29'
+  echo '<br /><br />Luați o zi liberă, o dată la 4 ani.' ) > citireanuala.imp
+#
+imp2ld citireanuala.imp citireanuala 2 | grep -v '..\...'
+chmod go+r citireanuala.dat citireanuala.idx
+exit 0

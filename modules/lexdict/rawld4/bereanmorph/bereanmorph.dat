@@ -1,0 +1,1390 @@
+ADJ
+Adjective
+ADJ-AFP
+Adjective - Accusative Feminine Plural
+ADJ-AFP-C
+Adjective - Accusative Feminine Plural - Comparative
+ADJ-AFS
+Adjective - Accusative Feminine Singular
+ADJ-AFS-C
+Adjective - Accusative Feminine Singular - Comparative
+ADJ-AFS-S
+Adjective - Accusative Feminine Singular - Superlative
+ADJ-AMP
+Adjective - Accusative Masculine Plural
+ADJ-AMP-C
+Adjective - Accusative Masculine Plural - Comparative
+ADJ-AMS
+Adjective - Accusative Masculine Singular
+ADJ-AMS-C
+Adjective - Accusative Masculine Singular - Comparative
+ADJ-ANP
+Adjective - Accusative Neuter Plural
+ADJ-ANP-C
+Adjective - Accusative Neuter Plural - Comparative
+ADJ-ANP-S
+Adjective - Accusative Neuter Plural - Superlative
+ADJ-ANS
+Adjective - Accusative Neuter Singular
+ADJ-ANS-C
+Adjective - Accusative Neuter Singular - Comparative
+ADJ-ANS-S
+Adjective - Accusative Neuter Singular - Superlative
+ADJ-DFP
+Adjective - Dative Feminine Plural
+ADJ-DFP-C
+Adjective - Dative Feminine Plural - Comparative
+ADJ-DFS
+Adjective - Dative Feminine Singular
+ADJ-DFS-C
+Adjective - Dative Feminine Singular - Comparative
+ADJ-DFS-S
+Adjective - Dative Feminine Singular - Superlative
+ADJ-DMP
+Adjective - Dative Masculine Plural
+ADJ-DMP-C
+Adjective - Dative Masculine Plural - Comparative
+ADJ-DMS
+Adjective - Dative Masculine Singular
+ADJ-DMS-C
+Adjective - Dative Masculine Singular - Comparative
+ADJ-DMS-S
+Adjective - Dative Masculine Singular - Superlative
+ADJ-DNP
+Adjective - Dative Neuter Plural
+ADJ-DNP-S
+Adjective - Dative Neuter Plural - Superlative
+ADJ-DNS
+Adjective - Dative Neuter Singular
+ADJ-DNS-C
+Adjective - Dative Neuter Singular - Comparative
+ADJ-DNS-S
+Adjective - Dative Neuter Singular - Superlative
+ADJ-GFP
+Adjective - Genitive Feminine Plural
+ADJ-GFP-S
+Adjective - Genitive Feminine Plural - Superlative
+ADJ-GFS
+Adjective - Genitive Feminine Singular
+ADJ-GFS-C
+Adjective - Genitive Feminine Singular - Comparative
+ADJ-GMP
+Adjective - Genitive Masculine Plural
+ADJ-GMP-C
+Adjective - Genitive Masculine Plural - Comparative
+ADJ-GMP-S
+Adjective - Genitive Masculine Plural - Superlative
+ADJ-GMS
+Adjective - Genitive Masculine Singular
+ADJ-GMS-C
+Adjective - Genitive Masculine Singular - Comparative
+ADJ-GMS-S
+Adjective - Genitive Masculine Singular - Superlative
+ADJ-GNP
+Adjective - Genitive Neuter Plural
+ADJ-GNP-C
+Adjective - Genitive Neuter Plural - Comparative
+ADJ-GNP-S
+Adjective - Genitive Neuter Plural - Superlative
+ADJ-GNS
+Adjective - Genitive Neuter Singular
+ADJ-GNS-S
+Adjective - Genitive Neuter Singular - Superlative
+ADJ-NFP
+Adjective - Nominative Feminine Plural
+ADJ-NFP-C
+Adjective - Nominative Feminine Plural - Comparative
+ADJ-NFP-S
+Adjective - Nominative Feminine Plural - Superlative
+ADJ-NFS
+Adjective - Nominative Feminine Singular
+ADJ-NFS-C
+Adjective - Nominative Feminine Singular - Comparative
+ADJ-NFS-S
+Adjective - Nominative Feminine Singular - Superlative
+ADJ-NMP
+Adjective - Nominative Masculine Plural
+ADJ-NMP-C
+Adjective - Nominative Masculine Plural - Comparative
+ADJ-NMS
+Adjective - Nominative Masculine Singular
+ADJ-NMS-C
+Adjective - Nominative Masculine Singular - Comparative
+ADJ-NMS-S
+Adjective - Nominative Masculine Singular - Superlative
+ADJ-NNP
+Adjective - Nominative Neuter Plural
+ADJ-NNP-C
+Adjective - Nominative Neuter Plural - Comparative
+ADJ-NNS
+Adjective - Nominative Neuter Singular
+ADJ-NNS-C
+Adjective - Nominative Neuter Singular - Comparative
+ADJ-VFS
+Adjective - Vocative Feminine Singular
+ADJ-VMP
+Adjective - Vocative Masculine Plural
+ADJ-VMP-C
+Adjective - Vocative Masculine Plural - Comparative
+ADJ-VMS
+Adjective - Vocative Masculine Singular
+ADJ-VMS-S
+Adjective - Vocative Masculine Singular - Superlative
+ADJ-VNP
+Adjective - Vocative Neuter Plural
+ADJ-VNS
+Adjective - Vocative Neuter Singular
+ADV
+Adverb
+ADV
+Adverb - Superlative
+ADV-C
+Adverb - Comparative
+ADV-S
+Adverb - Superlative
+ART-AFP
+Article - Accusative Feminine Plural
+ART-AFS
+Article - Accusative Feminine Singular
+ART-AMP
+Article - Accusative Masculine Plural
+ART-AMS
+Article - Accusative Masculine Singular
+ART-ANP
+Article - Accusative Neuter Plural
+ART-ANS
+Article - Accusative Neuter Singular
+ART-DFP
+Article - Dative Feminine Plural
+ART-DFS
+Article - Dative Feminine Singular
+ART-DMP
+Article - Dative Masculine Plural
+ART-DMS
+Article - Dative Masculine Singular
+ART-DNP
+Article - Dative Neuter Plural
+ART-DNS
+Article - Dative Neuter Singular
+ART-GFP
+Article - Genitive Feminine Plural
+ART-GFS
+Article - Genitive Feminine Singular
+ART-GMP
+Article - Genitive Masculine Plural
+ART-GMS
+Article - Genitive Masculine Singular
+ART-GNP
+Article - Genitive Neuter Plural
+ART-GNS
+Article - Genitive Neuter Singular
+ART-NFP
+Article - Nominative Feminine Plural
+ART-NFS
+Article - Nominative Feminine Singular
+ART-NMP
+Article - Nominative Masculine Plural
+ART-NMS
+Article - Nominative Masculine Singular
+ART-NNP
+Article - Nominative Neuter Plural
+ART-NNS
+Article - Nominative Neuter Singular
+ART-VFP
+Article - Vocative Feminine Plural
+ART-VFS
+Article - Vocative Feminine Singular
+ART-VMP
+Article - Vocative Masculine Plural
+ART-VMS
+Article - Vocative Masculine Singular
+ART-VNP
+Article - Vocative Neuter Plural
+ART-VNS
+Article - Vocative Neuter Singular
+CONJ
+Conjunction
+DPRO-AFP
+Demonstrative Pronoun - Accusative Feminine Plural
+DPRO-AFS
+Demonstrative Pronoun - Accusative Feminine Singular
+DPRO-AMP
+Demonstrative Pronoun - Accusative Masculine Plural
+DPRO-AMS
+Demonstrative Pronoun - Accusative Masculine Singular
+DPRO-ANP
+Demonstrative Pronoun - Accusative Neuter Plural
+DPRO-ANS
+Demonstrative Pronoun - Accusative Neuter Singular
+DPRO-DFP
+Demonstrative Pronoun - Dative Feminine Plural
+DPRO-DFS
+Demonstrative Pronoun - Dative Feminine Singular
+DPRO-DMP
+Demonstrative Pronoun - Dative Masculine Plural
+DPRO-DMS
+Demonstrative Pronoun - Dative Masculine Singular
+DPRO-DNP
+Demonstrative Pronoun - Dative Neuter Plural
+DPRO-DNS
+Demonstrative Pronoun - Dative Neuter Singular
+DPRO-GFP
+Demonstrative Pronoun - Genitive Feminine Plural
+DPRO-GFS
+Demonstrative Pronoun - Genitive Feminine Singular
+DPRO-GMP
+Demonstrative Pronoun - Genitive Masculine Plural
+DPRO-GMS
+Demonstrative Pronoun - Genitive Masculine Singular
+DPRO-GNP
+Demonstrative Pronoun - Genitive Neuter Plural
+DPRO-GNS
+Demonstrative Pronoun - Genitive Neuter Singular
+DPRO-NFP
+Demonstrative Pronoun - Nominative Feminine Plural
+DPRO-NFS
+Demonstrative Pronoun - Nominative Feminine Singular
+DPRO-NMP
+Demonstrative Pronoun - Nominative Masculine Plural
+DPRO-NMS
+Demonstrative Pronoun - Nominative Masculine Singular
+DPRO-NNP
+Demonstrative Pronoun - Nominative Neuter Plural
+DPRO-NNS
+Demonstrative Pronoun - Nominative Neuter Singular
+HEB
+Hebrew Word
+HEB
+Hebrew Word
+I
+Interjection
+INDEC
+Indec
+INTPRTCL
+IntPrtcl
+IPRO-AFP
+Interrogative / Indefinite Pronoun - Accusative Feminine Plural
+IPRO-AFS
+Interrogative / Indefinite Pronoun - Accusative Feminine Singular
+IPRO-AMP
+Interrogative / Indefinite Pronoun - Accusative Masculine Plural
+IPRO-AMS
+Interrogative / Indefinite Pronoun - Accusative Masculine Singular
+IPRO-ANP
+Interrogative / Indefinite Pronoun - Accusative Neuter Plural
+IPRO-ANS
+Interrogative / Indefinite Pronoun - Accusative Neuter Singular
+IPRO-DFS
+Interrogative / Indefinite Pronoun - Dative Feminine Singular
+IPRO-DMP
+Interrogative / Indefinite Pronoun - Dative Masculine Plural
+IPRO-DMS
+Interrogative / Indefinite Pronoun - Dative Masculine Singular
+IPRO-DNS
+Interrogative / Indefinite Pronoun - Dative Neuter Singular
+IPRO-GFP
+Interrogative / Indefinite Pronoun - Genitive Feminine Plural
+IPRO-GFS
+Interrogative / Indefinite Pronoun - Genitive Feminine Singular
+IPRO-GMP
+Interrogative / Indefinite Pronoun - Genitive Masculine Plural
+IPRO-GMS
+Interrogative / Indefinite Pronoun - Genitive Masculine Singular
+IPRO-GNP
+Interrogative / Indefinite Pronoun - Genitive Neuter Plural
+IPRO-GNS
+Interrogative / Indefinite Pronoun - Genitive Neuter Singular
+IPRO-NFP
+Interrogative / Indefinite Pronoun - Nominative Feminine Plural
+IPRO-NFS
+Interrogative / Indefinite Pronoun - Nominative Feminine Singular
+IPRO-NMP
+Interrogative / Indefinite Pronoun - Nominative Masculine Plural
+IPRO-NMS
+Interrogative / Indefinite Pronoun - Nominative Masculine Singular
+IPRO-NNP
+Interrogative / Indefinite Pronoun - Nominative Neuter Plural
+IPRO-NNS
+Interrogative / Indefinite Pronoun - Nominative Neuter Singular
+N-AFP
+Noun - Accusative Feminine Plural
+N-AFS
+Noun - Accusative Feminine Singular
+N-AMP
+Noun - Accusative Masculine Plural
+N-AMS
+Noun - Accusative Masculine Singular
+N-ANP
+Noun - Accusative Neuter Plural
+N-ANS
+Noun - Accusative Neuter Singular
+N-DFP
+Noun - Dative Feminine Plural
+N-DFS
+Noun - Dative Feminine Singular
+N-DMP
+Noun - Dative Masculine Plural
+N-DMS
+Noun - Dative Masculine Singular
+N-DNP
+Noun - Dative Neuter Plural
+N-DNS
+Noun - Dative Neuter Singular
+N-GFP
+Noun - Genitive Feminine Plural
+N-GFS
+Noun - Genitive Feminine Singular
+N-GMP
+Noun - Genitive Masculine Plural
+N-GMS
+Noun - Genitive Masculine Singular
+N-GNP
+Noun - Genitive Neuter Plural
+N-GNS
+Noun - Genitive Neuter Singular
+N-NFP
+Noun - Nominative Feminine Plural
+N-NFS
+Noun - Nominative Feminine Singular
+N-NMP
+Noun - Nominative Masculine Plural
+N-NMS
+Noun - Nominative Masculine Singular
+N-NNP
+Noun - Nominative Neuter Plural
+N-NNS
+Noun - Nominative Neuter Singular
+N
+Noun
+N-VFP
+Noun - Vocative Feminine Plural
+N-VFS
+Noun - Vocative Feminine Singular
+N-VMP
+Noun - Vocative Masculine Plural
+N-VMS
+Noun - Vocative Masculine Singular
+N-VNP
+Noun - Vocative Neuter Plural
+N-VNS
+Noun - Vocative Neuter Singular
+PPRO-A1P
+Personal / Possessive Pronoun - Accusative 1st Person Plural
+PPRO-A1S
+Personal / Possessive Pronoun - Accusative 1st Person Singular
+PPRO-A2P
+Personal / Possessive Pronoun - Accusative 2nd Person Plural
+PPRO-A2S
+Personal / Possessive Pronoun - Accusative 2nd Person Singular
+PPRO-AF1P
+Personal / Possessive Pronoun - Accusative Feminine 1st Person Plural
+PPRO-AF1S
+Personal / Possessive Pronoun - Accusative Feminine 1st Person Singular
+PPRO-AF2P
+Personal / Possessive Pronoun - Accusative Feminine 2nd Person Plural
+PPRO-AF2S
+Personal / Possessive Pronoun - Accusative Feminine 2nd Person Singular
+PPRO-AF3P
+Personal / Possessive Pronoun - Accusative Feminine 3rd Person Plural
+PPRO-AF3S
+Personal / Possessive Pronoun - Accusative Feminine 3rd Person Singular
+PPRO-AM1P
+Personal / Possessive Pronoun - Accusative Masculine 1st Person Plural
+PPRO-AM1S
+Personal / Possessive Pronoun - Accusative Masculine 1st Person Singular
+PPRO-AM2P
+Personal / Possessive Pronoun - Accusative Masculine 2nd Person Plural
+PPRO-AM2S
+Personal / Possessive Pronoun - Accusative Masculine 2nd Person Singular
+PPRO-AM3P
+Personal / Possessive Pronoun - Accusative Masculine 3rd Person Plural
+PPRO-AM3S
+Personal / Possessive Pronoun - Accusative Masculine 3rd Person Singular
+PPRO-AN1P
+Personal / Possessive Pronoun - Accusative Neuter 1st Person Plural
+PPRO-AN1S
+Personal / Possessive Pronoun - Accusative Neuter 1st Person Singular
+PPRO-AN2P
+Personal / Possessive Pronoun - Accusative Neuter 2nd Person Plural
+PPRO-AN2S
+Personal / Possessive Pronoun - Accusative Neuter 2nd Person Singular
+PPRO-AN3P
+Personal / Possessive Pronoun - Accusative Neuter 3rd Person Plural
+PPRO-AN3S
+Personal / Possessive Pronoun - Accusative Neuter 3rd Person Singular
+PPRO-D1P
+Personal / Possessive Pronoun - Dative 1st Person Plural
+PPRO-D1S
+Personal / Possessive Pronoun - Dative 1st Person Singular
+PPRO-D2P
+Personal / Possessive Pronoun - Dative 2nd Person Plural
+PPRO-D2S
+Personal / Possessive Pronoun - Dative 2nd Person Singular
+PPRO-DF1P
+Personal / Possessive Pronoun - Dative Feminine 1st Person Plural
+PPRO-DF1S
+Personal / Possessive Pronoun - Dative Feminine 1st Person Singular
+PPRO-DF2P
+Personal / Possessive Pronoun - Dative Feminine 2nd Person Plural
+PPRO-DF2S
+Personal / Possessive Pronoun - Dative Feminine 2nd Person Singular
+PPRO-DF3P
+Personal / Possessive Pronoun - Dative Feminine 3rd Person Plural
+PPRO-DF3S
+Personal / Possessive Pronoun - Dative Feminine 3rd Person Singular
+PPRO-DM1P
+Personal / Possessive Pronoun - Dative Masculine 1st Person Plural
+PPRO-DM1S
+Personal / Possessive Pronoun - Dative Masculine 1st Person Singular
+PPRO-DM2P
+Personal / Possessive Pronoun - Dative Masculine 2nd Person Plural
+PPRO-DM2S
+Personal / Possessive Pronoun - Dative Masculine 2nd Person Singular
+PPRO-DM3P
+Personal / Possessive Pronoun - Dative Masculine 3rd Person Plural
+PPRO-DM3S
+Personal / Possessive Pronoun - Dative Masculine 3rd Person Singular
+PPRO-DN1P
+Personal / Possessive Pronoun - Dative Neuter 1st Person Plural
+PPRO-DN1S
+Personal / Possessive Pronoun - Dative Neuter 1st Person Singular
+PPRO-DN3P
+Personal / Possessive Pronoun - Dative Neuter 3rd Person Plural
+PPRO-DN3S
+Personal / Possessive Pronoun - Dative Neuter 3rd Person Singular
+PPRO-G1P
+Personal / Possessive Pronoun - Genitive 1st Person Plural
+PPRO-G1S
+Personal / Possessive Pronoun - Genitive 1st Person Singular
+PPRO-G2P
+Personal / Possessive Pronoun - Genitive 2nd Person Plural
+PPRO-G2S
+Personal / Possessive Pronoun - Genitive 2nd Person Singular
+PPRO-GF1P
+Personal / Possessive Pronoun - Genitive Feminine 1st Person Plural
+PPRO-GF1S
+Personal / Possessive Pronoun - Genitive Feminine 1st Person Singular
+PPRO-GF2P
+Personal / Possessive Pronoun - Genitive Feminine 2nd Person Plural
+PPRO-GF2S
+Personal / Possessive Pronoun - Genitive Feminine 2nd Person Singular
+PPRO-GF3P
+Personal / Possessive Pronoun - Genitive Feminine 3rd Person Plural
+PPRO-GF3S
+Personal / Possessive Pronoun - Genitive Feminine 3rd Person Singular
+PPRO-GM1S
+Personal / Possessive Pronoun - Genitive Masculine 1st Person Singular
+PPRO-GM2S
+Personal / Possessive Pronoun - Genitive Masculine 2nd Person Singular
+PPRO-GM3P
+Personal / Possessive Pronoun - Genitive Masculine 3rd Person Plural
+PPRO-GM3S
+Personal / Possessive Pronoun - Genitive Masculine 3rd Person Singular
+PPRO-GN1P
+Personal / Possessive Pronoun - Genitive Neuter 1st Person Plural
+PPRO-GN3P
+Personal / Possessive Pronoun - Genitive Neuter 3rd Person Plural
+PPRO-GN3S
+Personal / Possessive Pronoun - Genitive Neuter 3rd Person Singular
+PPRO-N1P
+Personal / Possessive Pronoun - Nominative 1st Person Plural
+PPRO-N1S
+Personal / Possessive Pronoun - Nominative 1st Person Singular
+PPRO-N2P
+Personal / Possessive Pronoun - Nominative 2nd Person Plural
+PPRO-N2S
+Personal / Possessive Pronoun - Nominative 2nd Person Singular
+PPRO-NF1P
+Personal / Possessive Pronoun - Nominative Feminine 1st Person Plural
+PPRO-NF1S
+Personal / Possessive Pronoun - Nominative Feminine 1st Person Singular
+PPRO-NF2P
+Personal / Possessive Pronoun - Nominative Feminine 2nd Person Plural
+PPRO-NF3S
+Personal / Possessive Pronoun - Nominative Feminine 3rd Person Singular
+PPRO-NFS
+Personal / Possessive Pronoun - Nominative Feminine Singular
+PPRO-NM1P
+Personal / Possessive Pronoun - Nominative Masculine 1st Person Plural
+PPRO-NM1S
+Personal / Possessive Pronoun - Nominative Masculine 1st Person Singular
+PPRO-NM2P
+Personal / Possessive Pronoun - Nominative Masculine 2nd Person Plural
+PPRO-NM2S
+Personal / Possessive Pronoun - Nominative Masculine 2nd Person Singular
+PPRO-NM3P
+Personal / Possessive Pronoun - Nominative Masculine 3rd Person Plural
+PPRO-NM3S
+Personal / Possessive Pronoun - Nominative Masculine 3rd Person Singular
+PPRO-NN1P
+Personal / Possessive Pronoun - Nominative Neuter 1st Person Plural
+PPRO-NN1S
+Personal / Possessive Pronoun - Nominative Neuter 1st Person Singular
+PPRO-NN2P
+Personal / Possessive Pronoun - Nominative Neuter 2nd Person Plural
+PPRO-NN2S
+Personal / Possessive Pronoun - Nominative Neuter 2nd Person Singular
+PPRO-NN3P
+Personal / Possessive Pronoun - Nominative Neuter 3rd Person Plural
+PPRO-NN3S
+Personal / Possessive Pronoun - Nominative Neuter 3rd Person Singular
+PREP
+Preposition
+PRTCL
+Particle
+RECPRO-AMP
+Personal / Reciprocal Pronoun - Accusative Masculine Plural
+RECPRO-DMP
+Personal / Reciprocal Pronoun - Dative Masculine Plural
+RECPRO-DNP
+Personal / Reciprocal Pronoun - Dative Neuter Plural
+RECPRO-GMP
+Personal / Reciprocal Pronoun - Genitive Masculine Plural
+REFPRO-AF3P
+Reflexive Pronoun - Accusative Feminine 3rd Person Plural
+REFPRO-AF3S
+Reflexive Pronoun - Accusative Feminine 3rd Person Singular
+REFPRO-AM3P
+Reflexive Pronoun - Accusative Masculine 3rd Person Plural
+REFPRO-AM3S
+Reflexive Pronoun - Accusative Masculine 3rd Person Singular
+REFPRO-AN3P
+Reflexive Pronoun - Accusative Neuter 3rd Person Plural
+REFPRO-DF3P
+Reflexive Pronoun - Dative Feminine 3rd Person Plural
+REFPRO-DF3S
+Reflexive Pronoun - Dative Feminine 3rd Person Singular
+REFPRO-DM3P
+Reflexive Pronoun - Dative Masculine 3rd Person Plural
+REFPRO-DM3S
+Reflexive Pronoun - Dative Masculine 3rd Person Singular
+REFPRO-GF3P
+Reflexive Pronoun - Genitive Feminine 3rd Person Plural
+REFPRO-GF3S
+Reflexive Pronoun - Genitive Feminine 3rd Person Singular
+REFPRO-GM3P
+Reflexive Pronoun - Genitive Masculine 3rd Person Plural
+REFPRO-GM3S
+Reflexive Pronoun - Genitive Masculine 3rd Person Singular
+REFPRO-GN3P
+Reflexive Pronoun - Genitive Neuter 3rd Person Plural
+REFPRO-GN3S
+Reflexive Pronoun - Genitive Neuter 3rd Person Singular
+RELPRO-AFP
+Personal / Relative Pronoun - Accusative Feminine Plural
+RELPRO-AFS
+Personal / Relative Pronoun - Accusative Feminine Singular
+RELPRO-AMP
+Personal / Relative Pronoun - Accusative Masculine Plural
+RELPRO-AMS
+Personal / Relative Pronoun - Accusative Masculine Singular
+RELPRO-ANP
+Personal / Relative Pronoun - Accusative Neuter Plural
+RELPRO-ANS
+Personal / Relative Pronoun - Accusative Neuter Singular
+RELPRO-DFP
+Personal / Relative Pronoun - Dative Feminine Plural
+RELPRO-DFS
+Personal / Relative Pronoun - Dative Feminine Singular
+RELPRO-DMP
+Personal / Relative Pronoun - Dative Masculine Plural
+RELPRO-DMS
+Personal / Relative Pronoun - Dative Masculine Singular
+RELPRO-DNP
+Personal / Relative Pronoun - Dative Neuter Plural
+RELPRO-DNS
+Personal / Relative Pronoun - Dative Neuter Singular
+RELPRO-GFP
+Personal / Relative Pronoun - Genitive Feminine Plural
+RELPRO-GFS
+Personal / Relative Pronoun - Genitive Feminine Singular
+RELPRO-GMP
+Personal / Relative Pronoun - Genitive Masculine Plural
+RELPRO-GMS
+Personal / Relative Pronoun - Genitive Masculine Singular
+RELPRO-GNP
+Personal / Relative Pronoun - Genitive Neuter Plural
+RELPRO-GNS
+Personal / Relative Pronoun - Genitive Neuter Singular
+RELPRO-NFP
+Personal / Relative Pronoun - Nominative Feminine Plural
+RELPRO-NFS
+Personal / Relative Pronoun - Nominative Feminine Singular
+RELPRO-NMP
+Personal / Relative Pronoun - Nominative Masculine Plural
+RELPRO-NMS
+Personal / Relative Pronoun - Nominative Masculine Singular
+RELPRO-NNP
+Personal / Relative Pronoun - Nominative Neuter Plural
+RELPRO-NNS
+Personal / Relative Pronoun - Nominative Neuter Singular
+V-AIA-1P
+Verb - Aorist Indicative Active - 1st Person Plural
+V-AIA-1S
+Verb - Aorist Indicative Active - 1st Person Singular
+V-AIA-2P
+Verb - Aorist Indicative Active - 2nd Person Plural
+V-AIA-2S
+Verb - Aorist Indicative Active - 2nd Person Singular
+V-AIA-3P
+Verb - Aorist Indicative Active - 3rd Person Plural
+V-AIA-3S
+Verb - Aorist Indicative Active - 3rd Person Singular
+V-AIM-1P
+Verb - Aorist Indicative Middle - 1st Person Plural
+V-AIM-1S
+Verb - Aorist Indicative Middle - 1st Person Singular
+V-AIM-2P
+Verb - Aorist Indicative Middle - 2nd Person Plural
+V-AIM-2S
+Verb - Aorist Indicative Middle - 2nd Person Singular
+V-AIM-3P
+Verb - Aorist Indicative Middle - 3rd Person Plural
+V-AIM-3S
+Verb - Aorist Indicative Middle - 3rd Person Singular
+V-AIP-1P
+Verb - Aorist Indicative Passive - 1st Person Plural
+V-AIP-1S
+Verb - Aorist Indicative Passive - 1st Person Singular
+V-AIP-2P
+Verb - Aorist Indicative Passive - 2nd Person Plural
+V-AIP-2S
+Verb - Aorist Indicative Passive - 2nd Person Singular
+V-AIP-3P
+Verb - Aorist Indicative Passive - 3rd Person Plural
+V-AIP-3S
+Verb - Aorist Indicative Passive - 3rd Person Singular
+V-AMA-2P
+Verb - Aorist Imperative Active - 2nd Person Plural
+V-AMA-2S
+Verb - Aorist Imperative Active - 2nd Person Singular
+V-AMA-3P
+Verb - Aorist Imperative Active - 3rd Person Plural
+V-AMA-3S
+Verb - Aorist Imperative Active - 3rd Person Singular
+V-AMM-2P
+Verb - Aorist Imperative Middle - 2nd Person Plural
+V-AMM-2S
+Verb - Aorist Imperative Middle - 2nd Person Singular
+V-AMM-3P
+Verb - Aorist Imperative Middle - 3rd Person Plural
+V-AMM-3S
+Verb - Aorist Imperative Middle - 3rd Person Singular
+V-AMP-2P
+Verb - Aorist Imperative Passive - 2nd Person Plural
+V-AMP-2S
+Verb - Aorist Imperative Passive - 2nd Person Singular
+V-AMP-3P
+Verb - Aorist Imperative Passive - 3rd Person Plural
+V-AMP-3S
+Verb - Aorist Imperative Passive - 3rd Person Singular
+V-ANA
+Verb - Aorist Infinitive Active
+V-ANM-3S
+Verb - Aorist Infinitive Middle - 3rd Person Singular
+V-ANM/P
+Verb - Aorist Infinitive Middle or Passive
+V-ANM
+Verb - Aorist Infinitive Middle
+V-ANP
+Verb - Aorist Infinitive Passive
+V-AOA-3P
+Verb - Aorist Optative Active - 3rd Person Plural
+V-AOA-3S
+Verb - Aorist Optative Active - 3rd Person Singular
+V-AOM-1S
+Verb - Aorist Optative Middle - 1st Person Singular
+V-AOM-3S
+Verb - Aorist Optative Middle - 3rd Person Singular
+V-AOP-3S
+Verb - Aorist Optative Passive - 3rd Person Singular
+V-APA-AFP
+Verb - Aorist Participle Active - Accusative Feminine Plural
+V-APA-AFS
+Verb - Aorist Participle Active - Accusative Feminine Singular
+V-APA-AMP
+Verb - Aorist Participle Active - Accusative Masculine Plural
+V-APA-AMS
+Verb - Aorist Participle Active - Accusative Masculine Singular
+V-APA-ANP
+Verb - Aorist Participle Active - Accusative Neuter Plural
+V-APA-ANS
+Verb - Aorist Participle Active - Accusative Neuter Singular
+V-APA-DFP
+Verb - Aorist Participle Active - Dative Feminine Plural
+V-APA-DFS
+Verb - Aorist Participle Active - Dative Feminine Singular
+V-APA-DMP
+Verb - Aorist Participle Active - Dative Masculine Plural
+V-APA-DMS
+Verb - Aorist Participle Active - Dative Masculine Singular
+V-APA-GFS
+Verb - Aorist Participle Active - Genitive Feminine Singular
+V-APA-GMP
+Verb - Aorist Participle Active - Genitive Masculine Plural
+V-APA-GMS
+Verb - Aorist Participle Active - Genitive Masculine Singular
+V-APA-GNS
+Verb - Aorist Participle Active - Genitive Neuter Singular
+V-APA-NFP
+Verb - Aorist Participle Active - Nominative Feminine Plural
+V-APA-NFS
+Verb - Aorist Participle Active - Nominative Feminine Singular
+V-APA-NMP
+Verb - Aorist Participle Active - Nominative Masculine Plural
+V-APA-NMS
+Verb - Aorist Participle Active - Nominative Masculine Singular
+V-APA-NNP
+Verb - Aorist Participle Active - Nominative Neuter Plural
+V-APA-NNS
+Verb - Aorist Participle Active - Nominative Neuter Singular
+V-APM-AFS
+Verb - Aorist Participle Middle - Accusative Feminine Singular
+V-APM-AMP
+Verb - Aorist Participle Middle - Accusative Masculine Plural
+V-APM-AMS
+Verb - Aorist Participle Middle - Accusative Masculine Singular
+V-APM-ANP
+Verb - Aorist Participle Middle - Accusative Neuter Plural
+V-APM-ANS
+Verb - Aorist Participle Middle - Accusative Neuter Singular
+V-APM-DMP
+Verb - Aorist Participle Middle - Dative Masculine Plural
+V-APM-DNP
+Verb - Aorist Participle Middle - Dative Neuter Plural
+V-APM-GFP
+Verb - Aorist Participle Middle - Genitive Feminine Plural
+V-APM-GFS
+Verb - Aorist Participle Middle - Genitive Feminine Singular
+V-APM-GMP
+Verb - Aorist Participle Middle - Genitive Masculine Plural
+V-APM-GMS
+Verb - Aorist Participle Middle - Genitive Masculine Singular
+V-APM-GNP
+Verb - Aorist Participle Middle - Genitive Neuter Plural
+V-APM-GNS
+Verb - Aorist Participle Middle - Genitive Neuter Singular
+V-APM-NFP
+Verb - Aorist Participle Middle - Nominative Feminine Plural
+V-APM-NFS
+Verb - Aorist Participle Middle - Nominative Feminine Singular
+V-APM-NMP
+Verb - Aorist Participle Middle - Nominative Masculine Plural
+V-APM-NMS
+Verb - Aorist Participle Middle - Nominative Masculine Singular
+V-APM-NNS
+Verb - Aorist Participle Middle - Nominative Neuter Singular
+V-APM/P-ANP
+Verb - Aorist Participle Middle or Passive - Accusative Neuter Plural
+V-APM/P-GFS
+Verb - Aorist Participle Middle or Passive - Genitive Feminine Singular
+V-APM/P-NMS
+Verb - Aorist Participle Middle or Passive - Nominative Masculine Singular
+V-APP-AFS
+Verb - Aorist Participle Passive - Accusative Feminine Singular
+V-APP-AMP
+Verb - Aorist Participle Passive - Accusative Masculine Plural
+V-APP-AMS
+Verb - Aorist Participle Passive - Accusative Masculine Singular
+V-APP-ANP
+Verb - Aorist Participle Passive - Accusative Neuter Plural
+V-APP-ANS
+Verb - Aorist Participle Passive - Accusative Neuter Singular
+V-APP-DFS
+Verb - Aorist Participle Passive - Dative Feminine Singular
+V-APP-DMS
+Verb - Aorist Participle Passive - Dative Masculine Singular
+V-APP-DNP
+Verb - Aorist Participle Passive - Dative Neuter Plural
+V-APP-DNS
+Verb - Aorist Participle Passive - Dative Neuter Singular
+V-APP-GFP
+Verb - Aorist Participle Passive - Genitive Feminine Plural
+V-APP-GFS
+Verb - Aorist Participle Passive - Genitive Feminine Singular
+V-APP-GMP
+Verb - Aorist Participle Passive - Genitive Masculine Plural
+V-APP-GMS
+Verb - Aorist Participle Passive - Genitive Masculine Singular
+V-APP-GNP
+Verb - Aorist Participle Passive - Genitive Neuter Plural
+V-APP-GNS
+Verb - Aorist Participle Passive - Genitive Neuter Singular
+V-APP-NFP
+Verb - Aorist Participle Passive - Nominative Feminine Plural
+V-APP-NFS
+Verb - Aorist Participle Passive - Nominative Feminine Singular
+V-APP-NMP
+Verb - Aorist Participle Passive - Nominative Masculine Plural
+V-APP-NMS
+Verb - Aorist Participle Passive - Nominative Masculine Singular
+V-APP-NNP
+Verb - Aorist Participle Passive - Nominative Neuter Plural
+V-APP-NNS
+Verb - Aorist Participle Passive - Nominative Neuter Singular
+V-ASA-1P
+Verb - Aorist Subjunctive Active - 1st Person Plural
+V-ASA-1S
+Verb - Aorist Subjunctive Active - 1st Person Singular
+V-ASA-2P
+Verb - Aorist Subjunctive Active - 2nd Person Plural
+V-ASA-2S
+Verb - Aorist Subjunctive Active - 2nd Person Singular
+V-ASA-3P
+Verb - Aorist Subjunctive Active - 3rd Person Plural
+V-ASA-3S
+Verb - Aorist Subjunctive Active - 3rd Person Singular
+V-ASM-1P
+Verb - Aorist Subjunctive Middle - 1st Person Plural
+V-ASM-1S
+Verb - Aorist Subjunctive Middle - 1st Person Singular
+V-ASM-2P
+Verb - Aorist Subjunctive Middle - 2nd Person Plural
+V-ASM-2S
+Verb - Aorist Subjunctive Middle - 2nd Person Singular
+V-ASM-3P
+Verb - Aorist Subjunctive Middle - 3rd Person Plural
+V-ASM-3S
+Verb - Aorist Subjunctive Middle - 3rd Person Singular
+V-ASP-1P
+Verb - Aorist Subjunctive Passive - 1st Person Plural
+V-ASP-1S
+Verb - Aorist Subjunctive Passive - 1st Person Singular
+V-ASP-2P
+Verb - Aorist Subjunctive Passive - 2nd Person Plural
+V-ASP-2S
+Verb - Aorist Subjunctive Passive - 2nd Person Singular
+V-ASP-3P
+Verb - Aorist Subjunctive Passive - 3rd Person Plural
+V-ASP-3S
+Verb - Aorist Subjunctive Passive - 3rd Person Singular
+V-FI-3P
+Verb - Future Indicative - 3rd Person Plural
+V-FIA-1P
+Verb - Future Indicative Active - 1st Person Plural
+V-FIA-1S
+Verb - Future Indicative Active - 1st Person Singular
+V-FIA-2P
+Verb - Future Indicative Active - 2nd Person Plural
+V-FIA-2S
+Verb - Future Indicative Active - 2nd Person Singular
+V-FIA-3P
+Verb - Future Indicative Active - 3rd Person Plural
+V-FIA-3S
+Verb - Future Indicative Active - 3rd Person Singular
+V-FIM-1P
+Verb - Future Indicative Middle - 1st Person Plural
+V-FIM-1S
+Verb - Future Indicative Middle - 1st Person Singular
+V-FIM-2P
+Verb - Future Indicative Middle - 2nd Person Plural
+V-FIM-2S
+Verb - Future Indicative Middle - 2nd Person Singular
+V-FIM-3P
+Verb - Future Indicative Middle - 3rd Person Plural
+V-FIM-3S
+Verb - Future Indicative Middle - 3rd Person Singular
+V-FIM/P-2P
+Verb - Future Indicative Middle or Passive - 2nd Person Plural
+V-FIP-1P
+Verb - Future Indicative Passive - 1st Person Plural
+V-FIP-1S
+Verb - Future Indicative Passive - 1st Person Singular
+V-FIP-2P
+Verb - Future Indicative Passive - 2nd Person Plural
+V-FIP-2S
+Verb - Future Indicative Passive - 2nd Person Singular
+V-FIP-3P
+Verb - Future Indicative Passive - 3rd Person Plural
+V-FIP-3S
+Verb - Future Indicative Passive - 3rd Person Singular
+V-FNA
+Verb - Future Infinitive Active
+V-FNM
+Verb - Future Infinitive Middle
+V-FPA-ANP
+Verb - Future Participle Active - Accusative Neuter Plural
+V-FPA-NMP
+Verb - Future Participle Active - Nominative Masculine Plural
+V-FPA-NMS
+Verb - Future Participle Active - Nominative Masculine Singular
+V-FPM-ANS
+Verb - Future Participle Middle - Accusative Neuter Singular
+V-FPP-GNP
+Verb - Future Participle Passive - Genitive Neuter Plural
+V-IIA-1P
+Verb - Imperfect Indicative Active - 1st Person Plural
+V-IIA-1S
+Verb - Imperfect Indicative Active - 1st Person Singular
+V-IIA-2P
+Verb - Imperfect Indicative Active - 2nd Person Plural
+V-IIA-2S
+Verb - Imperfect Indicative Active - 2nd Person Singular
+V-IIA-3P
+Verb - Imperfect Indicative Active - 3rd Person Plural
+V-IIA-3S
+Verb - Imperfect Indicative Active - 3rd Person Singular
+V-IIM-1P
+Verb - Imperfect Indicative Middle - 1st Person Plural
+V-IIM-1S
+Verb - Imperfect Indicative Middle - 1st Person Singular
+V-IIM-2S
+Verb - Imperfect Indicative Middle - 2nd Person Singular
+V-IIM-3P
+Verb - Imperfect Indicative Middle - 3rd Person Plural
+V-IIM-3S
+Verb - Imperfect Indicative Middle - 3rd Person Singular
+V-IIM/P-1P
+Verb - Imperfect Indicative Middle or Passive - 1st Person Plural
+V-IIM/P-1S
+Verb - Imperfect Indicative Middle or Passive - 1st Person Singular
+V-IIM/P-2P
+Verb - Imperfect Indicative Middle or Passive - 2nd Person Plural
+V-IIM/P-2S
+Verb - Imperfect Indicative Middle or Passive - 2nd Person Singular
+V-IIM/P-3P
+Verb - Imperfect Indicative Middle or Passive - 3rd Person Plural
+V-IIM/P-3S
+Verb - Imperfect Indicative Middle or Passive - 3rd Person Singular
+V-IIP-1P
+Verb - Imperfect Indicative Passive - 1st Person Plural
+V-IIP-3P
+Verb - Imperfect Indicative Passive - 3rd Person Plural
+V-IIP-3S
+Verb - Imperfect Indicative Passive - 3rd Person Singular
+V-LIA-1S
+Verb - Pluperfect Indicative Active - 1st Person Singular
+V-LIA-2P
+Verb - Pluperfect Indicative Active - 2nd Person Plural
+V-LIA-2S
+Verb - Pluperfect Indicative Active - 2nd Person Singular
+V-LIA-3P
+Verb - Pluperfect Indicative Active - 3rd Person Plural
+V-LIA-3S
+Verb - Pluperfect Indicative Active - 3rd Person Singular
+V-LIM-3P
+Verb - Pluperfect Indicative Middle - 3rd Person Plural
+V-LIM-3S
+Verb - Pluperfect Indicative Middle - 3rd Person Singular
+V-LIM/P-3S
+Verb - Pluperfect Indicative Middle or Passive - 3rd Person Singular
+V-M-2P
+Verb - Imperative - 2nd Person Plural
+V-M-2S
+Verb - Imperative - 2nd Person Singular
+V-PI-3S
+Verb - Present Indicative - 3rd Person Singular
+V-PIA-1P
+Verb - Present Indicative Active - 1st Person Plural
+V-PIA-1S
+Verb - Present Indicative Active - 1st Person Singular
+V-PIA-2P
+Verb - Present Indicative Active - 2nd Person Plural
+V-PIA-2S
+Verb - Present Indicative Active - 2nd Person Singular
+V-PIA-3P
+Verb - Present Indicative Active - 3rd Person Plural
+V-PIA-3S
+Verb - Present Indicative Active - 3rd Person Singular
+V-PIM-1P
+Verb - Present Indicative Middle - 1st Person Plural
+V-PIM-1S
+Verb - Present Indicative Middle - 1st Person Singular
+V-PIM-2P
+Verb - Present Indicative Middle - 2nd Person Plural
+V-PIM-3P
+Verb - Present Indicative Middle - 3rd Person Plural
+V-PIM-3S
+Verb - Present Indicative Middle - 3rd Person Singular
+V-PIM/P-1P
+Verb - Present Indicative Middle or Passive - 1st Person Plural
+V-PIM/P-1S
+Verb - Present Indicative Middle or Passive - 1st Person Singular
+V-PIM/P-2P
+Verb - Present Indicative Middle or Passive - 2nd Person Plural
+V-PIM/P-2S
+Verb - Present Indicative Middle or Passive - 2nd Person Singular
+V-PIM/P-3P
+Verb - Present Indicative Middle or Passive - 3rd Person Plural
+V-PIM/P-3S
+Verb - Present Indicative Middle or Passive - 3rd Person Singular
+V-PIP-1S
+Verb - Present Indicative Passive - 1st Person Singular
+V-PIP-3S
+Verb - Present Indicative Passive - 3rd Person Singular
+V-PMA-2P
+Verb - Present Imperative Active - 2nd Person Plural
+V-PMA-2S
+Verb - Present Imperative Active - 2nd Person Singular
+V-PMA-3P
+Verb - Present Imperative Active - 3rd Person Plural
+V-PMA-3S
+Verb - Present Imperative Active - 3rd Person Singular
+V-PMM-2P
+Verb - Present Imperative Middle - 2nd Person Plural
+V-PMM-2S
+Verb - Present Imperative Middle - 2nd Person Singular
+V-PMM/P-2P
+Verb - Present Imperative Middle or Passive - 2nd Person Plural
+V-PMM/P-2S
+Verb - Present Imperative Middle or Passive - 2nd Person Singular
+V-PMM/P-3P
+Verb - Present Imperative Middle or Passive - 3rd Person Plural
+V-PMM/P-3S
+Verb - Present Imperative Middle or Passive - 3rd Person Singular
+V-PMP-2P
+Verb - Present Imperative Passive - 2nd Person Plural
+V-PMP-3S
+Verb - Present Imperative Passive - 3rd Person Singular
+V-PNA
+Verb - Present Infinitive Active
+V-PNM/P
+Verb - Present Infinitive Middle or Passive
+V-PNM
+Verb - Present Infinitive Middle
+V-PNP
+Verb - Present Infinitive Passive
+V-POA-2P
+Verb - Present Optative Active - 2nd Person Plural
+V-POA-3P
+Verb - Present Optative Active - 3rd Person Plural
+V-POA-3S
+Verb - Present Optative Active - 3rd Person Singular
+V-POM/P-1S
+Verb - Present Optative Middle or Passive - 1st Person Singular
+V-POM/P-3P
+Verb - Present Optative Middle or Passive - 3rd Person Plural
+V-POM/P-3S
+Verb - Present Optative Middle or Passive - 3rd Person Singular
+V-PPA-AFP
+Verb - Present Participle Active - Accusative Feminine Plural
+V-PPA-AFS
+Verb - Present Participle Active - Accusative Feminine Singular
+V-PPA-AMP
+Verb - Present Participle Active - Accusative Masculine Plural
+V-PPA-AMS
+Verb - Present Participle Active - Accusative Masculine Singular
+V-PPA-ANP
+Verb - Present Participle Active - Accusative Neuter Plural
+V-PPA-ANS
+Verb - Present Participle Active - Accusative Neuter Singular
+V-PPA-DFP
+Verb - Present Participle Active - Dative Feminine Plural
+V-PPA-DFS
+Verb - Present Participle Active - Dative Feminine Singular
+V-PPA-DMP
+Verb - Present Participle Active - Dative Masculine Plural
+V-PPA-DMS
+Verb - Present Participle Active - Dative Masculine Singular
+V-PPA-DNP
+Verb - Present Participle Active - Dative Neuter Plural
+V-PPA-DNS
+Verb - Present Participle Active - Dative Neuter Singular
+V-PPA-GFP
+Verb - Present Participle Active - Genitive Feminine Plural
+V-PPA-GFS
+Verb - Present Participle Active - Genitive Feminine Singular
+V-PPA-GMP
+Verb - Present Participle Active - Genitive Masculine Plural
+V-PPA-GMS
+Verb - Present Participle Active - Genitive Masculine Singular
+V-PPA-GNP
+Verb - Present Participle Active - Genitive Neuter Plural
+V-PPA-GNS
+Verb - Present Participle Active - Genitive Neuter Singular
+V-PPA-NFP
+Verb - Present Participle Active - Nominative Feminine Plural
+V-PPA-NFS
+Verb - Present Participle Active - Nominative Feminine Singular
+V-PPA-NM3S
+Verb - Present Participle Active - Nominative Masculine 3rd Person Singular
+V-PPA-NMP
+Verb - Present Participle Active - Nominative Masculine Plural
+V-PPA-NMS
+Verb - Present Participle Active - Nominative Masculine Singular
+V-PPA-NNP
+Verb - Present Participle Active - Nominative Neuter Plural
+V-PPA-NNS
+Verb - Present Participle Active - Nominative Neuter Singular
+V-PPA-VFS
+Verb - Present Participle Active - Vocative Feminine Singular
+V-PPA-VMP
+Verb - Present Participle Active - Vocative Masculine Plural
+V-PPA-VMS
+Verb - Present Participle Active - Vocative Masculine Singular
+V-PPM-AFS
+Verb - Present Participle Middle - Accusative Feminine Singular
+V-PPM-AMP
+Verb - Present Participle Middle - Accusative Masculine Plural
+V-PPM-AMS
+Verb - Present Participle Middle - Accusative Masculine Singular
+V-PPM-ANS
+Verb - Present Participle Middle - Accusative Neuter Singular
+V-PPM-DMP
+Verb - Present Participle Middle - Dative Masculine Plural
+V-PPM-DMS
+Verb - Present Participle Middle - Dative Masculine Singular
+V-PPM-GFP
+Verb - Present Participle Middle - Genitive Feminine Plural
+V-PPM-GFS
+Verb - Present Participle Middle - Genitive Feminine Singular
+V-PPM-GMP
+Verb - Present Participle Middle - Genitive Masculine Plural
+V-PPM-GMS
+Verb - Present Participle Middle - Genitive Masculine Singular
+V-PPM-GNP
+Verb - Present Participle Middle - Genitive Neuter Plural
+V-PPM-GNS
+Verb - Present Participle Middle - Genitive Neuter Singular
+V-PPM-NFP
+Verb - Present Participle Middle - Nominative Feminine Plural
+V-PPM-NFS
+Verb - Present Participle Middle - Nominative Feminine Singular
+V-PPM-NMP
+Verb - Present Participle Middle - Nominative Masculine Plural
+V-PPM-NMS
+Verb - Present Participle Middle - Nominative Masculine Singular
+V-PPM-NNS
+Verb - Present Participle Middle - Nominative Neuter Singular
+V-PPM/P-AFP
+Verb - Present Participle Middle or Passive - Accusative Feminine Plural
+V-PPM/P-AFS
+Verb - Present Participle Middle or Passive - Accusative Feminine Singular
+V-PPM/P-AMP
+Verb - Present Participle Middle or Passive - Accusative Masculine Plural
+V-PPM/P-AMS
+Verb - Present Participle Middle or Passive - Accusative Masculine Singular
+V-PPM/P-ANP
+Verb - Present Participle Middle or Passive - Accusative Neuter Plural
+V-PPM/P-ANS
+Verb - Present Participle Middle or Passive - Accusative Neuter Singular
+V-PPM/P-DFP
+Verb - Present Participle Middle or Passive - Dative Feminine Plural
+V-PPM/P-DFS
+Verb - Present Participle Middle or Passive - Dative Feminine Singular
+V-PPM/P-DMP
+Verb - Present Participle Middle or Passive - Dative Masculine Plural
+V-PPM/P-DMS
+Verb - Present Participle Middle or Passive - Dative Masculine Singular
+V-PPM/P-DNP
+Verb - Present Participle Middle or Passive - Dative Neuter Plural
+V-PPM/P-DNS
+Verb - Present Participle Middle or Passive - Dative Neuter Singular
+V-PPM/P-GFP
+Verb - Present Participle Middle or Passive - Genitive Feminine Plural
+V-PPM/P-GFS
+Verb - Present Participle Middle or Passive - Genitive Feminine Singular
+V-PPM/P-GMP
+Verb - Present Participle Middle or Passive - Genitive Masculine Plural
+V-PPM/P-GMS
+Verb - Present Participle Middle or Passive - Genitive Masculine Singular
+V-PPM/P-GNP
+Verb - Present Participle Middle or Passive - Genitive Neuter Plural
+V-PPM/P-GNS
+Verb - Present Participle Middle or Passive - Genitive Neuter Singular
+V-PPM/P-NFP
+Verb - Present Participle Middle or Passive - Nominative Feminine Plural
+V-PPM/P-NFS
+Verb - Present Participle Middle or Passive - Nominative Feminine Singular
+V-PPM/P-NMP
+Verb - Present Participle Middle or Passive - Nominative Masculine Plural
+V-PPM/P-NMS
+Verb - Present Participle Middle or Passive - Nominative Masculine Singular
+V-PPM/P-NNP
+Verb - Present Participle Middle or Passive - Nominative Neuter Plural
+V-PPM/P-NNS
+Verb - Present Participle Middle or Passive - Nominative Neuter Singular
+V-PPM/P-VMP
+Verb - Present Participle Middle or Passive - Vocative Masculine Plural
+V-PPM/P-VMS
+Verb - Present Participle Middle or Passive - Vocative Masculine Singular
+V-PPP-DMP
+Verb - Present Participle Passive - Dative Masculine Plural
+V-PPP-GMP
+Verb - Present Participle Passive - Genitive Masculine Plural
+V-PPP-GMS
+Verb - Present Participle Passive - Genitive Masculine Singular
+V-PPP-NMP
+Verb - Present Participle Passive - Nominative Masculine Plural
+V-PSA-1P
+Verb - Present Subjunctive Active - 1st Person Plural
+V-PSA-1S
+Verb - Present Subjunctive Active - 1st Person Singular
+V-PSA-2P
+Verb - Present Subjunctive Active - 2nd Person Plural
+V-PSA-2S
+Verb - Present Subjunctive Active - 2nd Person Singular
+V-PSA-3P
+Verb - Present Subjunctive Active - 3rd Person Plural
+V-PSA-3S
+Verb - Present Subjunctive Active - 3rd Person Singular
+V-PSM-1P
+Verb - Present Subjunctive Middle - 1st Person Plural
+V-PSM-1S
+Verb - Present Subjunctive Middle - 1st Person Singular
+V-PSM-2S
+Verb - Present Subjunctive Middle - 2nd Person Singular
+V-PSM-3S
+Verb - Present Subjunctive Middle - 3rd Person Singular
+V-PSM/P-1P
+Verb - Present Subjunctive Middle or Passive - 1st Person Plural
+V-PSM/P-1S
+Verb - Present Subjunctive Middle or Passive - 1st Person Singular
+V-PSM/P-2P
+Verb - Present Subjunctive Middle or Passive - 2nd Person Plural
+V-PSM/P-2S
+Verb - Present Subjunctive Middle or Passive - 2nd Person Singular
+V-PSM/P-3P
+Verb - Present Subjunctive Middle or Passive - 3rd Person Plural
+V-PSM/P-3S
+Verb - Present Subjunctive Middle or Passive - 3rd Person Singular
+V-RIA-1P
+Verb - Perfect Indicative Active - 1st Person Plural
+V-RIA-1S
+Verb - Perfect Indicative Active - 1st Person Singular
+V-RIA-2P
+Verb - Perfect Indicative Active - 2nd Person Plural
+V-RIA-2S
+Verb - Perfect Indicative Active - 2nd Person Singular
+V-RIA-3P
+Verb - Perfect Indicative Active - 3rd Person Plural
+V-RIA-3S
+Verb - Perfect Indicative Active - 3rd Person Singular
+V-RIM-2S
+Verb - Perfect Indicative Middle - 2nd Person Singular
+V-RIM-3S
+Verb - Perfect Indicative Middle - 3rd Person Singular
+V-RIM/P-1P
+Verb - Perfect Indicative Middle or Passive - 1st Person Plural
+V-RIM/P-1S
+Verb - Perfect Indicative Middle or Passive - 1st Person Singular
+V-RIM/P-2P
+Verb - Perfect Indicative Middle or Passive - 2nd Person Plural
+V-RIM/P-2S
+Verb - Perfect Indicative Middle or Passive - 2nd Person Singular
+V-RIM/P-3P
+Verb - Perfect Indicative Middle or Passive - 3rd Person Plural
+V-RIM/P-3S
+Verb - Perfect Indicative Middle or Passive - 3rd Person Singular
+V-RIP-1P
+Verb - Perfect Indicative Passive - 1st Person Plural
+V-RMA-2P
+Verb - Perfect Imperative Active - 2nd Person Plural
+V-RMM/P-2P
+Verb - Perfect Imperative Middle or Passive - 2nd Person Plural
+V-RMM/P-2S
+Verb - Perfect Imperative Middle or Passive - 2nd Person Singular
+V-RNA
+Verb - Perfect Infinitive Active
+V-RNM/P
+Verb - Perfect Infinitive Middle or Passive
+V-RPA-AFS
+Verb - Perfect Participle Active - Accusative Feminine Singular
+V-RPA-AMP
+Verb - Perfect Participle Active - Accusative Masculine Plural
+V-RPA-AMS
+Verb - Perfect Participle Active - Accusative Masculine Singular
+V-RPA-ANP
+Verb - Perfect Participle Active - Accusative Neuter Plural
+V-RPA-ANS
+Verb - Perfect Participle Active - Accusative Neuter Singular
+V-RPA-DMP
+Verb - Perfect Participle Active - Dative Masculine Plural
+V-RPA-DMS
+Verb - Perfect Participle Active - Dative Masculine Singular
+V-RPA-DNS
+Verb - Perfect Participle Active - Dative Neuter Singular
+V-RPA-GFS
+Verb - Perfect Participle Active - Genitive Feminine Singular
+V-RPA-GMP
+Verb - Perfect Participle Active - Genitive Masculine Plural
+V-RPA-GMS
+Verb - Perfect Participle Active - Genitive Masculine Singular
+V-RPA-GNP
+Verb - Perfect Participle Active - Genitive Neuter Plural
+V-RPA-NFP
+Verb - Perfect Participle Active - Nominative Feminine Plural
+V-RPA-NFS
+Verb - Perfect Participle Active - Nominative Feminine Singular
+V-RPA-NMP
+Verb - Perfect Participle Active - Nominative Masculine Plural
+V-RPA-NMS
+Verb - Perfect Participle Active - Nominative Masculine Singular
+V-RPA-NNP
+Verb - Perfect Participle Active - Nominative Neuter Plural
+V-RPA-NNS
+Verb - Perfect Participle Active - Nominative Neuter Singular
+V-RPM-AMS
+Verb - Perfect Participle Middle - Accusative Masculine Singular
+V-RPM-NMP
+Verb - Perfect Participle Middle - Nominative Masculine Plural
+V-RPM-NMS
+Verb - Perfect Participle Middle - Nominative Masculine Singular
+V-RPM/P-AFP
+Verb - Perfect Participle Middle or Passive - Accusative Feminine Plural
+V-RPM/P-AFS
+Verb - Perfect Participle Middle or Passive - Accusative Feminine Singular
+V-RPM/P-AMP
+Verb - Perfect Participle Middle or Passive - Accusative Masculine Plural
+V-RPM/P-AMS
+Verb - Perfect Participle Middle or Passive - Accusative Masculine Singular
+V-RPM/P-ANP
+Verb - Perfect Participle Middle or Passive - Accusative Neuter Plural
+V-RPM/P-ANS
+Verb - Perfect Participle Middle or Passive - Accusative Neuter Singular
+V-RPM/P-DFP
+Verb - Perfect Participle Middle or Passive - Dative Feminine Plural
+V-RPM/P-DFS
+Verb - Perfect Participle Middle or Passive - Dative Feminine Singular
+V-RPM/P-DMP
+Verb - Perfect Participle Middle or Passive - Dative Masculine Plural
+V-RPM/P-DMS
+Verb - Perfect Participle Middle or Passive - Dative Masculine Singular
+V-RPM/P-DNP
+Verb - Perfect Participle Middle or Passive - Dative Neuter Plural
+V-RPM/P-DNS
+Verb - Perfect Participle Middle or Passive - Dative Neuter Singular
+V-RPM/P-GFP
+Verb - Perfect Participle Middle or Passive - Genitive Feminine Plural
+V-RPM/P-GFS
+Verb - Perfect Participle Middle or Passive - Genitive Feminine Singular
+V-RPM/P-GMP
+Verb - Perfect Participle Middle or Passive - Genitive Masculine Plural
+V-RPM/P-GMS
+Verb - Perfect Participle Middle or Passive - Genitive Masculine Singular
+V-RPM/P-GNP
+Verb - Perfect Participle Middle or Passive - Genitive Neuter Plural
+V-RPM/P-GNS
+Verb - Perfect Participle Middle or Passive - Genitive Neuter Singular
+V-RPM/P-NFP
+Verb - Perfect Participle Middle or Passive - Nominative Feminine Plural
+V-RPM/P-NFS
+Verb - Perfect Participle Middle or Passive - Nominative Feminine Singular
+V-RPM/P-NMP
+Verb - Perfect Participle Middle or Passive - Nominative Masculine Plural
+V-RPM/P-NMS
+Verb - Perfect Participle Middle or Passive - Nominative Masculine Singular
+V-RPM/P-NNP
+Verb - Perfect Participle Middle or Passive - Nominative Neuter Plural
+V-RPM/P-NNS
+Verb - Perfect Participle Middle or Passive - Nominative Neuter Singular
+V-RPM/P-VFS
+Verb - Perfect Participle Middle or Passive - Vocative Feminine Singular
+V-RPM/P-VMP
+Verb - Perfect Participle Middle or Passive - Vocative Masculine Plural
+V-RPM/P-VMS
+Verb - Perfect Participle Middle or Passive - Vocative Masculine Singular
+V-RPP-AFS
+Verb - Perfect Participle Passive - Accusative Feminine Singular
+V-RPP-AMP
+Verb - Perfect Participle Passive - Accusative Masculine Plural
+V-RPP-NFS
+Verb - Perfect Participle Passive - Nominative Feminine Singular
+V-RSA-1P
+Verb - Perfect Subjunctive Active - 1st Person Plural
+V-RSA-1S
+Verb - Perfect Subjunctive Active - 1st Person Singular
+V-RSA-2P
+Verb - Perfect Subjunctive Active - 2nd Person Plural
+V-RSA-2S
+Verb - Perfect Subjunctive Active - 2nd Person Singular

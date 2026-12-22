@@ -1,0 +1,28 @@
+#!/bin/sh
+cat ../dict-1.4/strongsrealgreek.imp |
+while read tag1 tag2 word rest ; do
+    case "$tag1" in
+	'$$$'*)
+	    ;;
+	'<a'*)
+	    case "$tag2" in
+		name*)
+		    if [ "$word" = Not -a "$rest" = Used ] ; then
+			continue
+		    fi
+		    echo '$$$'"$word"
+		    ;;
+		*)  ;;
+	    esac
+	    echo "$tag1" "$tag2" "$word" "$rest"
+	    ;;
+	*)
+	    echo "$tag1" "$tag2" "$word" "$rest"
+	    ;;
+    esac
+done |
+sed -e '/\$\$\$/s;<b>;;' -e '/\$\$\$/s;</b>;;' |
+sed -e 's/  \+/ /g' > invstrongsrealgreek.imp
+imp2ld invstrongsrealgreek.imp invstrongsrealgr z
+chmod go+r invstrongsrealgr.*
+exit 0

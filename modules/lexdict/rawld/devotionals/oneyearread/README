@@ -1,0 +1,10 @@
+If you are on a system with a proper shell (e.g. Linux, BSD, Solaris,
+Cygwin, possibly mSys), then you can re-build OneYearRead to give you
+whatever start date you wish.
+
+Pick the starting MM.DD of your study (exactly 2 digits each):
+
+bash ./BuildModule 05.11
+
+You may possibly need to restart your Sword application after
+doing this, because the underlying content will have changed.

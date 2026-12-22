@@ -1,0 +1,26 @@
+#!/bin/sh
+# vs2osisref 'acts 1:1;1chr 7:12'
+#
+# add proper hyperlinking of verse references
+# there is no longer any excuse for any biblical material to include
+# verse references that are not linked for direct, immediate access.
+# i mean, come on, we're all about BIBLE SOFTWARE, right?
+#
+. hack.expressions
+# we still have to hack slightly with original string matches instead of $Xstuff.
+#
+mod2imp ACDC |
+sed -e 's/\([123]\) \?\([CJKPST]\)/\1\2/g' \
+    -e 's/'"$Xxref"'/<ref osisRef="\1">\1\6<\/ref>\7/g' \
+    -e 's/osisRef="Apostles/osisRef="Acts/g' \
+    -e 's/\(Acts of the \)\(<ref [^>]\+>\)/\2\1/g' \
+    -e 's/\(St\. \)\(<ref [^>]\+>\)/\2\1/g' \
+    -e 's/,\(<\/ref>\)/\1,/g' \
+    -e 's/\(osisRef="'"$Xbook"' '"$Xchapterverse"'\), /\1-/g' \
+    -e 's/\([0-9]\),">/\1">/g' \
+    -e 's/\(osisRef="\)\('"$Xbook"'\) \([0-9]\+\):\([0-9]\+\)/\1\2.\4.\5/g' \
+    -e 's/\(\('"$Xnumberedbookstart"'\|'"$Xnamedbookstart"'\)[a-z]\+\.\)\./\1/g' \
+    -e 's/osisRef="/&Bible:/g' |
+imp2ld /dev/stdin acdcref
+chmod go+r acdcref*
+exit 0

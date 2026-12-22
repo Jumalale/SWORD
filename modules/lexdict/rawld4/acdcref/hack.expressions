@@ -1,0 +1,23 @@
+#!/bin/sh
+#
+# sample citation
+# "1Kings 7:2-5,9"
+#
+# full raw pattern
+# \(\(\([123] \?[CJKPST]\|[AC-Z]\)[a-z]\+\.\? *\)\?[0-9]\+:[0-9]\+\([-,:]\( \?[0-9]\+\)\?\)*\)\([a-z]\|ff\.\)\?\([],.;:)=]\| [A-Za-z(=[]\)
+# +1+2+3                        -3             -2                 +2     +3          -3  -2 -1+1           -1  +1                       -1
+#  1 2 3                                                           4      5                    6                7
+#
+# pattern bits
+#
+Xnumberedbookstart="[123] \?[CJKPST]"
+Xnamedbookstart="[AC-Z]"
+Xbook="\($Xnumberedbookstart\|$Xnamedbookstart\)[a-z]\+\.\?"
+Xoptionalbook="\($Xbook *\)\?"
+Xchapterverse="[0-9]\+:[0-9]\+"
+Xverserepeat="\([-,:]\( \?[0-9]\+\)\?\)*"
+Xcite="$Xchapterverse$Xverserepeat"
+Xsuffix="\([a-z]\|ff\.\)\?"
+Xterminator="\([],.;:)=]\| [A-Za-z(=[]\)"
+Xfullref="$Xoptionalbook$Xcite"
+Xxref="\($Xfullref\)$Xsuffix$Xterminator"

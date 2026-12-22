@@ -1,0 +1,29 @@
+#!/bin/sh
+mod2imp Nave |
+while read x ; do
+    case "$x" in
+	*#*\|*) DASHN="" ;;
+	*#*)    DASHN="-n" WAITING=yes ;;
+	*\|*)   DASHN="" WAITING=no ;;
+	*)      DASHN="" && [ "$WAITING" = yes ] && DASHN="-n" ;;
+    esac
+    echo $DASHN "$x"
+done |
+sed -e 's_^ *#\(.*[0-9].*\)|_<br />\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;#<scripRef passage="\1">\1</scripRef>|_g' \
+    -e 's;\(See \(also \)\?\)\([- ,A-Z]\+\)\(, \(above\|below\)\(,\? and\)\?\)\?$;\1<a href="sword://NaveLinked/\3">\3</a>\4;g' \
+    -e 's|^-|<br />\&nbsp;-|g' \
+    -e 's_^\._<br />\&nbsp;\&nbsp;\&nbsp;._g' \
+    -e 's;^$;<br />;' |
+(   LINE=plain
+    while read x ; do
+	if [ "$x" = '<br />' ] ; then
+	    [ "$LINE" != break ] && echo "$x"
+	    LINE=break
+	else
+	    echo "$x"" "
+	    LINE=plain
+	fi
+    done ) |
+imp2ld /dev/stdin navelinked
+chmod +r navelinked*
+exit 0

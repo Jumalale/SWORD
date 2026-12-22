@@ -1,0 +1,4 @@
+#!/bin/sh -x
+sed -e 's/$/\r/' < netmap.imp | imp2ld /dev/stdin -4 -o netmap
+chmod go+r netmap.dat netmap.idx
+exit 0

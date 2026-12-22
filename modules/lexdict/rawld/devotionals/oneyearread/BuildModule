@@ -1,0 +1,36 @@
+#!/bin/bash
+case "$1" in
+    [0-9][0-9].[0-9][0-9]) ;;
+    *) echo Usage: BuildModule DATE '(in MM.DD format)' && exit 1 ;;
+esac
+#
+export _POSIX2_VERSION=199209	# i like old head/tail syntax.
+#
+d="$1"
+shift
+daynum="`grep ^$d oneyearread.DATE | cut -f2 -d' '`"
+if [ -z "$daynum" ] ; then
+    echo date must be in MM.DD format && exit 1
+fi
+#
+( set -- `tail +$daynum oneyearread.DATE | cut -f1 -d' '`
+  head -$[366-$daynum] oneyearread.CONTENT |
+  while read content ; do
+      echo '$$$'"$1"
+      echo "$content"
+      shift
+  done
+  #
+  set -- `head -$[$daynum-1] oneyearread.DATE | cut -f1 -d' '`
+  tail -$[$daynum-1] oneyearread.CONTENT |
+  while read content ; do
+      echo '$$$'"$1"
+      echo "$content"
+      shift
+  done
+  echo '$$$02.29'
+  echo '<br /><br />Take a day off, once every 4 years' ) > oneyearread.imp
+#
+imp2ld oneyearread.imp oneyearread 2 | grep -v '..\...'
+chmod go+r oneyearread.dat oneyearread.idx
+exit 0

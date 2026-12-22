@@ -1,0 +1,10 @@
+Dacă sunteți pe un sistem cu un shell corespunzător (de ex. GNU/Linux, BSD,
+Solaris, Cygwin, sau altele asemănătoare UNIX), puteți reconstrui modulul
+CitireAnuala pentru a alege orice dată de pornire doriți.
+
+Alegeți data de pornire sub forma LL.ZZ (exact 2 cifre fiecare):
+
+bash ./ConstruiesteModul 05.25
+
+Probabil că va fi nevoie să reporniți aplicația Sword după reconstruirea modulului,
+deoarece conținutul afișat va fi modificat.

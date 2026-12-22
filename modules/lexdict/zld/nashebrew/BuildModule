@@ -1,0 +1,71 @@
+#!/bin/sh
+#
+# Construct new Sword modules from Lockman's lexicons' *.xml.
+#
+for language in nasgreek nashebrew
+do
+    echo "$language"
+    case "$language" in
+	nasgreek)  mod=NASGreek wordbreak="" ;;
+	nashebrew) mod=NASHebrew wordbreak="<br />" ;;
+    esac
+    sed -e '/<\/\?body>/d' -e 's/^[ \t]*//' < "$language".xml |
+    tr '\r' '\n' |
+    while read first second third
+    do
+        case "$first" in
+	    '<superentry')
+		key="${second#id=\"[GH]}"
+		key="${key%\"}"
+		echo '$$$'0"$key"
+		echo See '<'a href=\"sword://"$mod"/0"$key"a\"'>'"$key"'[a-c]</a>'.
+		# consume the rest of the superentry.
+		# the subsequent regular entries duplicate its content.
+		while read x
+		do
+		    if [ "$x" = "</superentry>" ] ; then
+			break
+		    fi
+		done
+		;;
+	    *) # nothing special here - just echo all of it
+		echo "$first" "$second" "$third"
+		;;
+	esac
+    done |
+    sed -e '/<\/entry>/d' \
+	-e 's;<entry id="\([GH]\)\([0-9]\+[a-z]\?\)" key="\1\2">;$$$0\2;g' \
+	-e 's;</\?form>;;g' \
+	-e 's;<hi rend="italic">\([^<]\+\)</hi>;<i>\1</i>;g' \
+	-e 's;<hi rend="bold">\([^<]\+\)</hi>;<b>\1</b>;g' \
+	-e 's;<sense n="1">;1. ;g' \
+	-e 's;<sense n="\([2-9]\)">;<br /><br />\1. ;g' \
+	-e 's;</sense>;;g' \
+	-e 's;,</pron>;</pron>,;g' \
+	-e 's;<pron>\([^ ]\+\) (<xref doc="bdb" to="id (\([^)]\+\))">.*</xref>)</pron>;<pron>\1</pron> <small><em>(bdb:\2)</em></small>;g' \
+	-e 's; \(or\|and\)</pron>;</pron> <small><em>\1</em></small>;g' \
+	-e 's;<pron>\(.\+\) and \(.\+\)</pron>;<pron>\1</pron> <small><em>and</em></small> <pron>\2</pron>;g' \
+	-e 's;<D></pron>;</pron>;g' \
+	-e 's;<pron><orth>\([^<]\+\)</orth> ;<orth>\1</orth> <pron>;g' \
+	-e 's;<pron>\([^ ]\+\) \(([^)]\+)\)</pron>;<pron>\1</pron> \2;g' \
+	-e 's;<pron><B>;<pron>;g' \
+	-e 's;<pron>\(.\+\)</pron>;\\<i>\1</i>\\;g' \
+	-e 's;</pron>\(.\+\)<pron>;</i>\\\1\\<i>;g' \
+	-e 's;<D>);)<D>;g' \
+	-e 's;<B>\(.\+\)<D>;<b>\1</b>;g' \
+	-e 's;<orth>\(.\+\)</orth>;<b>\1</b>'"$wordbreak"';g' \
+	-e 's;<etym>\(.\+\)</etym>;<br /><i><u>Etymology</u></i>: \1;g' \
+	-e 's;<def>\(.\+\)</def>;<br /><i><u>Definition</u></i>: \1;g' \
+	-e 's;<usg>\(.\+\)</usg>;<br /><i><u>Usage</u></i>: \1;g' \
+	-e 's;<expan abbr="[^"]\+">\([^<]\+\)</expan>;\1;g' \
+	-e 's;<abbr expan="[^"]\+">\([^<]\+\)</abbr>;\1;g' \
+	-e 's;<ref target="G\([^"]\+\)">G\1</ref>;<a href="sword://NASGreek/0\1">G\1</a>;g' \
+	-e 's;<ref target="H\([^"]\+\)">H\1</ref>;<a href="sword://NASHebrew/0\1">H\1</a>;g' \
+	-e 's;\\<i><b>\([^<]\+\)</b></i>\\;\\<i>\1</i>\\;g' \
+	-e 's;^ *;;g' \
+	-e '/^ *$/d' \
+	-e 's;$; ;' \
+	-e '/^\$\$\$/s; $;;' |
+    imp2ld /dev/stdin "$language" z
+    chmod go+r "$language".*
+done

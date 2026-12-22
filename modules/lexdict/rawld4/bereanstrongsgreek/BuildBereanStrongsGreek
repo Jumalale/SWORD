@@ -1,0 +1,17 @@
+#!/bin/sh
+#
+# copy/paste 2 columns for strongs number + meaning to
+# a separate sheet, and export as strongs.csv.
+#
+grep -v ^, strongs.csv |
+tail +2 |
+sed -e 's/,/\t/' |
+tr -d '"' |
+sort -nu |
+while read idx meaning ; do
+    echo '$$$'"`printf "%05d" $idx`"
+    echo $meaning
+done > strongs.imp
+mkdir -p ~/.sword/modules/lexdict/rawld4/bereanstrongsgreek
+imp2ld strongs.imp -4 -o ~/.sword/modules/lexdict/rawld4/bereanstrongsgreek/bereanstrongsgreek
+chmod +r ~/.sword/modules/lexdict/rawld4/bereanstrongsgreek/*
